@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Detective de figuras · Geometría de 5.º</title><style>
+:root{color-scheme:light;--ink:#172a46;--sub:#405571;--mint:#e9f8f2;--teal:#086356;--line:#c8d9e3}*{box-sizing:border-box}body{margin:0;background:#eef5fb;color:var(--ink);font:1rem/1.5 system-ui,sans-serif}main{max-width:660px;margin:auto;padding:16px}a{color:var(--teal);font-weight:700}header{background:#152d51;border-radius:20px;margin-top:12px;padding:20px;color:white}header p{margin:5px 0 0;color:#d9ecf8}h1{font-size:clamp(1.65rem,6vw,2.4rem);line-height:1.15;margin:6px 0}h2{font-size:clamp(1.2rem,4vw,1.6rem);line-height:1.24;margin:6px 0}.eyebrow{letter-spacing:.11em;font-size:.78rem;text-transform:uppercase;font-weight:800}article{background:white;border:1px solid var(--line);border-radius:20px;padding:clamp(15px,4vw,22px);margin-top:12px}#prompt{margin:7px 0}#figure:empty{display:none}svg{display:block;width:100%;max-width:380px;margin:6px auto;height:auto;background:#f5fafc;border-radius:14px}svg :is(path,polygon,polyline,line,rect,circle){stroke-linecap:round;stroke-linejoin:round}svg .shape{stroke:#086356;stroke-width:3;fill:#d7f3e8}svg .edge{stroke:#172a46;stroke-width:3;fill:none}svg .mark{stroke:#a64b12;stroke-width:3;fill:none}svg text{fill:#172a46;font-size:13px;font-weight:650}#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:8px;margin:12px 0}button{font:inherit;font-weight:750;border:1px solid var(--line);border-radius:11px;background:white;color:var(--ink);padding:10px 12px;min-height:44px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #912dce;outline-offset:3px}button.primary{background:var(--teal);color:white;border-color:var(--teal)}button[disabled]{opacity:.64;color:var(--ink)}button.correct[disabled]{opacity:1;background:var(--mint);border-color:#168874}button.wrong[disabled]{opacity:1;background:#fff0df;border-color:#a64b12}#feedback:not(:empty),#hinttext:not(:empty){border-radius:10px;background:#edf6fb;padding:8px 11px;margin:8px 0}#actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}progress{width:100%;accent-color:var(--teal)}#status{margin:10px 0 1px;color:var(--sub);font-weight:700}footer{margin-top:13px;color:var(--sub);font-size:.875rem}
+</style></head><body><main><a href="./">← Volver al portal</a><header><span class="eyebrow">Matemáticas · 5.º de Primaria</span><h1>Detective de figuras</h1><p>Ocho retos cortos. Mira, responde y comprueba.</p></header><p id="status"></p><progress id="progress" value="0" max="8" aria-label="Retos completados"></progress><article><h2 id="title" tabindex="-1"></h2><p id="prompt"></p><div id="figure"></div><div id="choices" aria-label="Opciones de respuesta"></div><p id="hinttext" aria-live="polite"></p><p id="feedback" aria-live="polite"></p><div id="actions"><button id="hint" type="button">Ver pista</button><button id="retry" type="button" hidden>Volver a intentar</button><button id="next" type="button" class="primary" hidden>Siguiente</button></div></article><footer>Repaso de geometría, no es el temario oficial de la prueba.</footer></main>
+<script>
+'use strict';
+const svg=(label,d)=>'<svg viewBox="0 0 320 144" role="img" aria-label="'+label+'">'+d+'</svg>';
+const cut=svg('Un cuadrado con una esquina cortada y las dos piezas por separado','<rect class="edge" x="20" y="24" width="70" height="70"/><path class="mark" d="M66 24l24 24"/><text x="27" y="120">Cuadrado</text><path class="edge" d="M108 60h20m-7-6 7 6-7 6"/><polygon class="shape" points="148,24 195,24 219,48 219,94 148,94"/><text x="151" y="120">Grande</text><polygon class="shape" points="262,26 288,26 288,52"/><text x="241" y="120">Pequeña</text>');
+const para=svg('Figura cerrada con dos lados horizontales y dos inclinados','<polygon class="shape" points="86,106 213,106 244,38 117,38"/>');
+const open=svg('Cuatro segmentos con un hueco visible','<polyline class="edge" points="91,108 225,108 245,35 121,35 101,75"/>');
+const angle=(type)=>svg(type===1?'Dos rayos, con una marca cuadrada en el vértice':'Dos rayos y un arco que marca su abertura',type===1?'<path class="edge" d="M113 28v83h114"/><path class="mark" d="M113 91h20v20"/>':'<path class="edge" d="M'+(type===0?'201 50':'76 37')+'l'+(type===0?'-76 62':'60 75')+'h104"/><path class="mark" d="'+(type===0?'M149 112A24 24 0 0 0 144 96':'M160 112A24 24 0 0 0 121 93')+'"/>');
+const triangle=svg('Triángulo con una marca en cada uno de dos lados y un ángulo de 110 grados','<polygon class="shape" points="62,112 160,43 258,112"/><path class="edge" d="M105 75l9 13M215 75l-9 13"/><path class="mark" d="M139 58Q160 82 181 58"/><text x="144" y="95">110°</text>');
+const straight=svg('Una recta dividida por un rayo en dos ángulos contiguos','<path class="edge" d="M30 106h260m-130 0 74-74"/><path class="mark" d="M118 106A42 42 0 0 1 190 76m0 0A42 42 0 0 1 202 106"/><text x="104" y="60">135°</text><text x="215" y="96">?</text>');
+const qs=[
+['La esquina cortada','Repasa con el dedo el borde de la pieza grande. ¿Cuántos lados tiene?',cut,['4','5','3'],1,'Cuenta el lado nuevo que dejó el corte.','La grande tiene 5: conserva los cuatro lados originales, dos más cortos, y gana el del corte. La pequeña tiene 3.'],
+['Un cuadrilátero inclinado','No tiene ángulos rectos. ¿Sigue siendo un cuadrilátero?',para,['No','Sí'],1,'Comprueba si la figura está cerrada y cuenta los lados.','Sí: está cerrada y tiene cuatro lados rectos. Ningún ángulo tiene que medir 90°.'],
+['La figura abierta','¿Es un polígono?',open,['Sí','No'],1,'¿Puedes recorrer el borde y volver al inicio sin saltar?', 'No. Un polígono está cerrado, y aquí hay un hueco.'],
+['La abertura pequeña','¿Qué tipo de ángulo es?',angle(0),['Agudo','Recto','Obtuso'],0,'Compáralo con la esquina de una hoja de papel.','Es agudo: se abre menos de 90°.'],
+['La esquina de una hoja','¿Qué tipo de ángulo es?',angle(1),['Agudo','Obtuso','Recto'],2,'El cuadrito en el vértice marca 90°.','Es recto: mide 90°.'],
+['La abertura grande','¿Qué tipo de ángulo es?',angle(2),['Obtuso','Agudo','Recto'],0,'Se abre más que la esquina de una hoja, pero no llega a formar una recta.','Es obtuso: mide más de 90° y menos de 180°.'],
+['Un triángulo, dos apellidos','Tiene dos lados iguales y un ángulo de 110°. ¿Cómo lo clasificas?',triangle,['Escaleno y rectángulo','Isósceles y obtusángulo','Equilátero y acutángulo'],1,'Los lados iguales dan el primer nombre. El ángulo mayor da el segundo.','Isósceles por los dos lados iguales, y obtusángulo por el ángulo de 110°.'],
+['El ángulo que falta','Los dos ángulos forman una línea recta. ¿Cuánto mide el pequeño?',straight,['35°','55°','45°'],2,'Una línea recta suma 180°. Resta el ángulo que conoces.','45°, porque 180° menos 135° son 45°.']
+];
+const $=id=>document.getElementById(id);
+let n=0, rightFirst=0, attempted=false, done=false;
+function render(focus){
+  done=false;attempted=false;$('hinttext').textContent='';$('feedback').textContent='';$('figure').replaceChildren();$('choices').replaceChildren();$('retry').hidden=true;$('next').hidden=true;
+  $('progress').value=n;
+  if(n===qs.length){
+    $('title').textContent='¡Misión completada!';$('status').textContent='8 de 8 retos';$('prompt').textContent='Acertaste '+rightFirst+' de 8 al primer intento. Para cerrar: explica en voz alta qué hace que una figura sea un cuadrilátero.';$('hint').hidden=true;$('next').textContent='Volver a empezar';$('next').hidden=false;
+  }else{
+    const q=qs[n];$('status').textContent='Reto '+(n+1)+' de '+qs.length;$('title').textContent=q[0];$('prompt').textContent=q[1];$('figure').innerHTML=q[2];$('hint').hidden=false;$('next').textContent=n===qs.length-1?'Ver resultado':'Siguiente';
+    q[3].forEach((value,i)=>{const b=document.createElement('button');b.type='button';b.textContent=value;b.addEventListener('click',()=>choose(i,b));$('choices').append(b);});
+  }
+  if(focus)$('title').focus();
+}
+function choose(i,b){
+  if(done)return;
+  const q=qs[n];const correct=i===q[4];
+  if(correct&&!attempted)rightFirst++;
+  attempted=true;done=true;
+  b.className=correct?'correct':'wrong';[...$('choices').children].forEach(el=>el.disabled=true);
+  $('feedback').textContent=correct?'¡Eso es! '+q[6]:'Todavía no. '+q[5]+' Prueba de nuevo.';
+  $('retry').hidden=correct;$('next').hidden=!correct;
+  if(correct){$('progress').value=n+1;$('next').focus()}else{$('retry').focus()}
+}
+$('hint').onclick=()=>$('hinttext').textContent=qs[n][5];
+$('retry').onclick=()=>{done=false;$('retry').hidden=true;$('feedback').textContent='';[...$('choices').children].forEach(b=>{b.disabled=false;b.className=''});$('choices').firstElementChild.focus()};
+$('next').onclick=()=>{if(n===qs.length){n=0;rightFirst=0}else{n++}render(true)};
+render(false);
+</script></body></html>
