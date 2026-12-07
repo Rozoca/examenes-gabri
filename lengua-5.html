@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Taller de Lengua · 5.º de Primaria</title><style>
+:root{--ink:#172a46;--sub:#405571;--teal:#086356;--line:#c8d9e3;--mint:#e7f6ef}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#eef5fb;color:var(--ink);font:1rem/1.53 system-ui,sans-serif}main{max-width:680px;margin:auto;padding:16px}a{color:var(--teal);font-weight:750}header{background:#152d51;border-radius:20px;margin-top:12px;padding:20px;color:white}header p{margin:6px 0 0;color:#d9ecf8}h1{font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.13;margin:6px 0}h2{font-size:clamp(1.23rem,4vw,1.64rem);line-height:1.25;margin:6px 0}.eyebrow{letter-spacing:.11em;font-size:.78rem;text-transform:uppercase;font-weight:800}article{background:white;border:1px solid var(--line);border-radius:20px;padding:clamp(15px,4vw,22px);margin-top:12px}.grid,#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(204px,100%),1fr));gap:8px;margin:12px 0}button,select{font:inherit;border:1px solid var(--line);border-radius:11px;background:white;color:var(--ink);padding:10px 12px;min-height:44px}button{font-weight:750;cursor:pointer}button:focus-visible,a:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #912dce;outline-offset:3px}button.primary{background:var(--teal);color:white;border-color:var(--teal)}button[disabled]{opacity:.60}button.correct[disabled]{opacity:1;background:var(--mint);border-color:#168874}button.wrong[disabled]{opacity:1;background:#fff0df;border-color:#a64b12}#feedback:not(:empty),#hinttext:not(:empty),#example:not(:empty){border-radius:10px;background:#edf6fb;padding:8px 11px;margin:8px 0}#actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}progress{width:100%;accent-color:var(--teal)}#status{margin:10px 0 1px;color:var(--sub);font-weight:700}footer{margin-top:13px;color:var(--sub);font-size:.875rem}textarea{display:block;width:100%;min-height:135px;margin:8px 0;font:inherit;border:1px solid var(--line);border-radius:10px;padding:10px}summary{cursor:pointer;font-weight:760}li+li{margin-top:8px}
+</style></head>
+<body><main><a href="./">← Volver al portal</a><header><span class="eyebrow">Lengua · 5.º de Primaria</span><h1>Taller de palabras</h1><p>Aprende con ejemplos. Luego resuelve un reto cada vez.</p></header>
+<article id="menu"><h2 id="menuTitle" tabindex="-1">¿Por dónde empezamos?</h2><p>Elige un tema o haz el minitest cuando te sientas listo.</p>
+<div class="grid"><button type="button" class="primary" data-route="s">1. Sustantivos</button><button type="button" data-route="a">2. Adjetivos</button><button type="button" data-route="d">3. Descripción</button><button type="button" data-route="m">Minitest mixto</button><button type="button" data-route="w">Practicar escritura</button></div>
+<details><summary>Ver esquema de repaso</summary><ul><li><b>Sustantivo:</b> nombra. Fíjate en género y número, propio o común, concreto o abstracto, individual o colectivo, contable o incontable cuando corresponda.</li><li><b>Adjetivo:</b> dice cómo es. Concuerda con el sustantivo en género y número. Puede estar en positivo, comparativo o superlativo.</li><li><b>Descripción:</b> ordena las ideas. En un personaje, aspecto, carácter y aficiones; en un lugar, dónde está, qué hay y qué transmite; en un objeto, qué es, cómo es, sus partes y su uso.</li></ul></details></article>
+<section id="lesson" hidden><p id="status"></p><progress id="progress" value="0" max="1" aria-label="Retos completados"></progress><article><h2 id="qtitle" tabindex="-1"></h2><p id="prompt"></p><p id="example"></p><div id="choices" aria-label="Opciones de respuesta"></div><p id="hinttext" aria-live="polite"></p><p id="feedback" aria-live="polite"></p><div id="actions"><button id="hint" type="button">Ver pista</button><button id="retry" type="button" hidden>Volver a intentar</button><button id="next" type="button" class="primary" hidden>Siguiente</button><button id="exit" type="button">Volver a temas</button></div></article></section>
+<article id="writing" hidden><h2 id="wtitle" tabindex="-1">Tu turno: escribe 3 o 4 frases</h2><label for="wtype">¿Qué vas a describir?</label> <select id="wtype"><option value="l">Un lugar</option><option value="p">Un personaje</option><option value="o">Un objeto</option></select><p id="wguide"></p><label for="draft">Mi descripción</label><textarea id="draft" placeholder="Escribe aquí tus frases…"></textarea><p>El borrador no se envía ni se guarda al cerrar la página.</p><details><summary>Ver un modelo y revisar mi texto</summary><p id="model"></p><ul><li>¿He ordenado los detalles?</li><li>¿He usado adjetivos concretos que concuerdan con los sustantivos?</li><li>¿He releído las frases y puesto puntos?</li></ul></details><div><button id="wexit" type="button">Volver a temas</button></div></article>
+<footer>Práctica de repaso con ejemplos propios. No es el temario oficial de la prueba.</footer></main>
+<script>
+'use strict';
+const data={
+s:[
+['Palabras que nombran','En «La tortuga duerme», ¿qué palabra es un sustantivo?',['duerme','tortuga','la'],1,'Busca la palabra que nombra al animal.','«Tortuga» nombra un animal; «duerme» indica una acción.'],
+['Género y número','¿Cuál es el género y el número de «las ventanas»?',['Femenino singular','Masculino plural','Femenino plural'],2,'Mira el artículo «las» y piensa si hay una o varias.','«Ventanas» es femenino y plural.'],
+['Común o propio','En «La ciudad de Toledo tiene murallas», ¿cuál es propio?',['ciudad','Toledo','murallas'],1,'Busca el nombre particular de una ciudad.','«Toledo» identifica una ciudad concreta y lleva mayúscula inicial.'],
+['Concreto o abstracto','¿Cuál es abstracto?',['Paciencia','Campana','Jabón'],0,'Piensa cuál nombra una cualidad, no algo que puedas percibir con los sentidos.','«Paciencia» nombra una cualidad y es abstracto.'],
+['Individual o colectivo','¿Qué sustantivo nombra un grupo aunque esté en singular?',['Abejas','Abeja','Enjambre'],2,'El plural de un sustantivo individual no lo convierte en colectivo.','«Enjambre» nombra un conjunto de abejas y está en singular.'],
+['Contable o incontable','¿En qué caso normalmente necesitas una medida o un recipiente para contar la cantidad?',['Cuadernos','Leche','Sillas'],1,'Puedes decir «dos sillas»; prueba ahora con «dos vasos de…».','«Leche» es incontable en este uso: contamos vasos o litros de leche.'],
+['Análisis completo','¿Cómo clasificarías «cuaderno» en «un cuaderno»?',['Común, concreto, individual, contable, masculino, singular','Propio, abstracto, colectivo, incontable, femenino, singular','Común, concreto, colectivo, contable, masculino, plural'],0,'Empieza por «un». Después piensa si puedes tocarlo, contar varios y si nombra un grupo.','«Cuaderno» es común, concreto, individual, contable, masculino y singular.']
+],
+a:[
+['El adjetivo dice cómo es','¿Qué palabra expresa una cualidad en «El camino estrecho llega al río»?',['camino','estrecho','río'],1,'Completa mentalmente «el camino es…».','«Estrecho» dice cómo es el camino.'],
+['Concordancia','Completa: «Las mochilas son ___».',['liviano','liviana','livianas'],2,'«Las mochilas» es femenino plural.','«Livianas» concuerda en género y número.'],
+['No siempre cambia la letra final','¿Qué opción está bien escrita?',['Una historia interesante','Una historia interesanta','Una historia interesantes'],0,'«Interesante» tiene la misma forma en masculino y en femenino singular.','«Interesante» no cambia de género, pero sí tiene plural: «interesantes».'],
+['Positivo','¿En qué frase se dice cómo es algo sin comparar ni intensificar?',['La torre es más alta que la casa.','La torre es alta.','La torre es altísima.'],1,'No busques «más» ni «-ísima».','«Alta» está en grado positivo.'],
+['Comparativos','¿Qué tipo de comparación hay en «El patio es tan amplio como la plaza»?',['Superioridad','Inferioridad','Igualdad'],2,'Fíjate en «tan… como».','«Tan amplio como» expresa igualdad. «Más… que» indica superioridad y «menos… que», inferioridad.'],
+['Superlativo','¿Qué grado tiene «resistente» en «La cuerda es muy resistente»?',['Superlativo','Positivo','Comparativo'],0,'«Muy» intensifica, no compara dos cosas.','Es superlativo. «Muy resistente» y «resistentísima» intensifican la cualidad.'],
+['Antónimos','Si el camino no es ancho, ¿qué adjetivo expresa lo contrario?',['Largo','Estrecho','Lejano'],1,'Piensa en cuánto espacio hay de un lado al otro.','«Estrecho» es antónimo de «ancho».']
+],
+d:[
+['Un personaje','¿Qué frase habla del carácter, no del aspecto?',['Lleva una gorra roja.','Es paciente y ayuda a sus amigos.','Tiene el pelo corto.'],1,'Carácter es cómo se comporta o cómo es por dentro.','Ser paciente describe el carácter; la gorra y el pelo describen el aspecto.'],
+['Un lugar','¿Qué frase ordena los elementos de un lugar?',['Hay cosas bonitas.','Me gustan los parques.','Al fondo hay una fuente; a la derecha, dos bancos.'],2,'Busca palabras que indican dónde está cada elemento.','«Al fondo» y «a la derecha» ayudan a imaginar dónde está cada cosa.'],
+['Los sentidos','¿Qué frase añade un sonido y un olor?',['Se oían pájaros y olía a hierba mojada.','La plaza era grande y circular.','Fuimos allí el sábado.'],0,'Busca algo que puedas oír y algo que puedas oler.','Los pájaros se oyen y la hierba mojada se huele.'],
+['Un objeto','¿Qué frase explica para qué sirve el objeto?',['Es de metal.','Sirve para alumbrar el camino.','Tiene un botón redondo.'],1,'El uso responde a «¿para qué?».','Alumbrar es su función; metal es el material y botón es una parte.'],
+['Una descripción útil','¿Qué versión ayuda más a imaginar la mochila?',['Es una cosa bonita.','Tiene cosas y la uso.','Es pequeña, verde y de tela. Tiene dos bolsillos y la uso para llevar libros.'],2,'Busca forma o tamaño, material, partes y uso.','La última da detalles concretos y ordenados: tamaño, color, material, partes y uso.']
+],
+m:[
+['Pregunta 1','¿Cuál es un sustantivo propio?',['Montaña','Pirineos','Sendero'],1,'Busca el nombre particular de un lugar.','«Pirineos» es un nombre propio.'],
+['Pregunta 2','¿Qué sustantivo es colectivo?',['Pez','Peces','Banco, en «un banco de peces»'],2,'Tiene que nombrar el grupo sin estar en plural.','«Banco» está en singular y nombra un conjunto de peces.'],
+['Pregunta 3','Completa: «Los árboles son ___».',['frondosos','frondosa','frondosas'],0,'Busca masculino plural.','«Frondosos» concuerda con «árboles».'],
+['Pregunta 4','¿Qué grado hay en «Este bolso es menos pesado que el otro»?',['Positivo','Comparativo de inferioridad','Superlativo'],1,'Mira «menos… que».','«Menos… que» indica comparativo de inferioridad.'],
+['Pregunta 5','¿Qué va bien después de presentar el lugar en una descripción?',['Un detalle que puedas ubicar con «al fondo»','Una lista de verbos en infinitivo','Una operación matemática'],0,'Ayuda al lector a orientarse dentro del lugar.','Después de presentar el lugar, puedes ordenar lo que hay usando expresiones de posición.'],
+['Pregunta 6','¿Qué adjetivo está en superlativo?',['Ligero','Tan ligero como','Ligerísimo'],2,'Busca la forma que intensifica sin comparar con otra cosa.','«Ligerísimo» intensifica la cualidad y es superlativo.']
+]};
+const intros={s:'Ejemplo: «el gato» nombra un animal; «Bruma» podría ser su nombre propio.',a:'Ejemplo: en «nubes grises», «nubes» nombra y «grises» dice cómo son.',d:'Truco: empieza por lo general y luego ordena los detalles.',m:''};
+const writing={l:['Di qué lugar es y dónde está. Añade dos detalles usando «a la derecha», «al fondo» u otra posición. Termina con una sensación.','El parque está junto a la estación. A la derecha hay una fuente baja y al fondo crecen tres pinos altos. El agua suena suave y me da tranquilidad.'],p:['Cuenta cómo es por fuera, cómo se comporta y qué le gusta hacer.','Inés lleva una chaqueta amarilla y botas altas. Es curiosa y siempre hace preguntas. Le gusta mirar las estrellas.'],o:['Di qué objeto es, cómo es, qué parte tiene y para qué sirve.','Mi linterna es pequeña y azul, de plástico duro. Tiene un botón negro en el mango. La uso para buscar cosas cuando se va la luz.']};
+const $=id=>document.getElementById(id);
+let route='',i=0,score=0,attempted=false,locked=false;
+function screen(id){for(const v of ['menu','lesson','writing'])$(v).hidden=v!==id}
+function home(){screen('menu');$('menuTitle').focus()}
+function start(r){route=r;i=0;score=0;screen('lesson');render()}
+function render(){
+  const qs=data[route];attempted=false;locked=false;$('choices').replaceChildren();$('hinttext').textContent='';$('feedback').textContent='';$('retry').hidden=true;$('next').hidden=true;$('hint').hidden=false;
+  $('progress').max=qs.length;$('progress').value=i;
+  if(i>=qs.length){
+    $('qtitle').textContent='¡Bloque completado!';$('status').textContent=qs.length+' de '+qs.length+' retos';$('prompt').textContent='Acertaste '+score+' de '+qs.length+' al primer intento. Lo importante es que sepas explicar por qué.';$('example').textContent='';$('hint').hidden=true;$('next').textContent='Repetir bloque';$('next').hidden=false;
+  }else{
+    const q=qs[i];$('status').textContent='Reto '+(i+1)+' de '+qs.length;$('qtitle').textContent=q[0];$('prompt').textContent=q[1];$('example').textContent=i===0?intros[route]:'';$('next').textContent=i===qs.length-1?'Ver resultado':'Siguiente';
+    q[2].forEach((label,k)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>choose(k,b);$('choices').append(b);});
+  }
+  $('qtitle').focus();
+}
+function choose(k,b){
+  if(locked)return;const q=data[route][i];const ok=k===q[3];if(ok&&!attempted)score++;
+  attempted=true;locked=true;b.className=ok?'correct':'wrong';[...$('choices').children].forEach(el=>el.disabled=true);
+  $('feedback').textContent=ok?'¡Eso es! '+q[5]:'Todavía no. '+q[4];$('retry').hidden=ok;$('next').hidden=!ok;if(ok){$('progress').value=i+1;$('next').focus()}else{$('retry').focus()}
+}
+$('hint').onclick=()=>$('hinttext').textContent=data[route][i][4];
+$('retry').onclick=()=>{locked=false;$('retry').hidden=true;$('feedback').textContent='';[...$('choices').children].forEach(el=>{el.disabled=false;el.className=''});$('choices').firstElementChild.focus()};
+$('next').onclick=()=>{if(i===data[route].length)start(route);else{i++;render()}};
+$('exit').onclick=home;$('wexit').onclick=home;
+function writingGuide(){const k=$('wtype').value;$('wguide').textContent=writing[k][0];$('model').textContent=writing[k][1]}
+$('wtype').onchange=writingGuide;
+document.querySelectorAll('[data-route]').forEach(b=>b.onclick=()=>{const r=b.dataset.route;if(r==='w'){screen('writing');writingGuide();$('wtitle').focus()}else start(r)});
+</script></body></html>
