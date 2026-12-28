@@ -1,0 +1,4610 @@
+[
+ {
+  "id": "figuras",
+  "title": "Detective de figuras",
+  "source": "geometria-5.html",
+  "tags": [
+   "mates"
+  ],
+  "rounds": [
+   {
+    "name": "Lados y ángulos",
+    "lesson": "Un polígono es una figura cerrada hecha con segmentos rectos. Recorre su borde con el dedo. Al volver al inicio, cuenta los tramos. Cuatro lados forman un cuadrilátero, aunque esté inclinado. Un ángulo agudo se abre menos que la esquina de una hoja.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "Dudu corta una esquina de un cuadrado de cartón para el decorado. ¿Cuántos lados tiene la pieza grande?",
+      "options": [
+       "4",
+       "5",
+       "3"
+      ],
+      "answer": "5",
+      "hint": "Cuenta el lado nuevo que dejó el corte.",
+      "why": "La grande tiene 5: conserva los cuatro lados originales, dos más cortos, y gana el del corte. La pequeña tiene 3.",
+      "figure": "cut",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Esta ventana del castillo no tiene ángulos rectos. ¿Es un cuadrilátero?",
+      "options": [
+       "No",
+       "Sí"
+      ],
+      "answer": "Sí",
+      "hint": "Comprueba si la figura está cerrada y cuenta los lados.",
+      "why": "Sí: está cerrada y tiene cuatro lados rectos. Ningún ángulo tiene que medir 90°.",
+      "figure": "para",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Preta ha movido una pieza del decorado. ¿Sigue siendo un polígono?",
+      "options": [
+       "Sí",
+       "No"
+      ],
+      "answer": "No",
+      "hint": "¿Puedes recorrer el borde y volver al inicio sin saltar?",
+      "why": "No. Un polígono está cerrado, y aquí hay un hueco.",
+      "figure": "open",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Abres la claqueta para empezar a grabar. ¿Qué tipo de ángulo forman las dos barras?",
+      "options": [
+       "Agudo",
+       "Recto",
+       "Obtuso"
+      ],
+      "answer": "Agudo",
+      "hint": "Compáralo con la esquina de una hoja de papel.",
+      "why": "Es agudo: se abre menos de 90°.",
+      "figure": "angle(0)",
+      "key": "0-3"
+     }
+    ]
+   },
+   {
+    "name": "El ángulo que falta",
+    "lesson": "Un ángulo recto mide 90°. Un obtuso mide más de 90° y menos de 180°. Dos ángulos juntos en línea recta suman 180°. Un triángulo con dos lados iguales es isósceles.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "En la esquina del tatami de judo ves este ángulo. ¿Cómo se llama?",
+      "options": [
+       "Agudo",
+       "Obtuso",
+       "Recto"
+      ],
+      "answer": "Recto",
+      "hint": "El cuadrito en el vértice marca 90°.",
+      "why": "Es recto: mide 90°.",
+      "figure": "angle(1)",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Dudu abre el mapa del tesoro. ¿Qué tipo de ángulo ves en el dibujo?",
+      "options": [
+       "Obtuso",
+       "Agudo",
+       "Recto"
+      ],
+      "answer": "Obtuso",
+      "hint": "Se abre más que la esquina de una hoja, pero no llega a formar una recta.",
+      "why": "Es obtuso: mide más de 90° y menos de 180°.",
+      "figure": "angle(2)",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "El escudo de un héroe tiene dos lados iguales y un ángulo de 110°. ¿Cómo se llama este triángulo?",
+      "options": [
+       "Escaleno y rectángulo",
+       "Isósceles y obtusángulo",
+       "Equilátero y acutángulo"
+      ],
+      "answer": "Isósceles y obtusángulo",
+      "hint": "Los lados iguales dan el primer nombre. El ángulo mayor da el segundo.",
+      "why": "Isósceles por los dos lados iguales, y obtusángulo por el ángulo de 110°.",
+      "figure": "triangle",
+      "key": "1-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Dos ángulos forman una línea recta en el plano del estudio. ¿Cuánto mide el pequeño?",
+      "options": [
+       "35°",
+       "55°",
+       "45°"
+      ],
+      "answer": "45°",
+      "hint": "Una línea recta suma 180°. Resta el ángulo que conoces.",
+      "why": "45°, porque 180° menos 135° son 45°.",
+      "figure": "straight",
+      "key": "1-3"
+     }
+    ]
+   }
+  ],
+  "topic": "geometría",
+  "end": "Dibuja un escudo de cuatro lados que no sea cuadrado. Explícale a Dudu por qué sigue siendo un cuadrilátero."
+ },
+ {
+  "id": "palabras",
+  "title": "Taller de palabras",
+  "source": "lengua-5.html",
+  "tags": [
+   "lengua"
+  ],
+  "rounds": [
+   {
+    "name": "Sustantivos",
+    "lesson": "Un sustantivo nombra algo. «Ciudad» es común y «Madrid» es propio. «Miedo» es abstracto porque nombra una emoción. El artículo te ayuda a ver el género y el número.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "En «La perrita juega», ¿qué palabra es un sustantivo?",
+      "options": [
+       "juega",
+       "perrita",
+       "la"
+      ],
+      "answer": "perrita",
+      "hint": "Busca la palabra que nombra al animal.",
+      "why": "«Perrita» nombra al animal. «Juega» dice qué hace.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el género y el número de «las ventanas»?",
+      "options": [
+       "Femenino singular",
+       "Masculino plural",
+       "Femenino plural"
+      ],
+      "answer": "Femenino plural",
+      "hint": "Mira el artículo «las» y piensa si hay una o varias.",
+      "why": "«Ventanas» es femenino y plural.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En «Mi amiga Preta lleva la pelota», ¿qué sustantivo es propio?",
+      "options": [
+       "amiga",
+       "Preta",
+       "pelota"
+      ],
+      "answer": "Preta",
+      "hint": "Busca el nombre que identifica a una perrita en concreto.",
+      "why": "Preta es su nombre propio y empieza con mayúscula. «Amiga» y «pelota» son nombres comunes.",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es abstracto?",
+      "options": [
+       "Paciencia",
+       "Campana",
+       "Jabón"
+      ],
+      "answer": "Paciencia",
+      "hint": "Piensa cuál nombra una cualidad, no algo que puedas percibir con los sentidos.",
+      "why": "«Paciencia» nombra una cualidad y es abstracto.",
+      "key": "0-3"
+     }
+    ]
+   },
+   {
+    "name": "Grupos y cantidades",
+    "lesson": "Un sustantivo colectivo en singular puede nombrar un grupo, como «rebaño». Puedes contar tres ovejas, pero para medir la leche necesitas litros o vasos.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué sustantivo nombra un grupo aunque esté en singular?",
+      "options": [
+       "Abejas",
+       "Abeja",
+       "Enjambre"
+      ],
+      "answer": "Enjambre",
+      "hint": "El plural de un sustantivo individual no lo convierte en colectivo.",
+      "why": "«Enjambre» nombra un conjunto de abejas y está en singular.",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿En qué caso normalmente necesitas una medida o un recipiente para contar la cantidad?",
+      "options": [
+       "Cuadernos",
+       "Leche",
+       "Sillas"
+      ],
+      "answer": "Leche",
+      "hint": "Puedes decir «dos sillas». Prueba ahora con «dos vasos de…».",
+      "why": "«Leche» es incontable en este uso: contamos vasos o litros de leche.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo clasificarías «cuaderno» en «un cuaderno»?",
+      "options": [
+       "Común, concreto, individual, contable, masculino, singular",
+       "Propio, abstracto, colectivo, incontable, femenino, singular",
+       "Común, concreto, colectivo, contable, masculino, plural"
+      ],
+      "answer": "Común, concreto, individual, contable, masculino, singular",
+      "hint": "Empieza por «un». Después piensa si puedes tocarlo, contar varios y si nombra un grupo.",
+      "why": "«Cuaderno» es común, concreto, individual, contable, masculino y singular.",
+      "key": "1-2"
+     }
+    ]
+   },
+   {
+    "name": "Adjetivos",
+    "lesson": "El adjetivo dice cómo es algo y concuerda con su nombre. Decimos «senderos largos» y «rutas largas». Algunos, como «alegre», valen para ambos géneros.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué palabra expresa una cualidad en «El héroe valiente cruza el río»?",
+      "options": [
+       "héroe",
+       "valiente",
+       "río"
+      ],
+      "answer": "valiente",
+      "hint": "Completa mentalmente «el héroe es…».",
+      "why": "El adjetivo «valiente» explica cómo es el héroe.",
+      "key": "2-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Completa: «Las mochilas son ___».",
+      "options": [
+       "liviano",
+       "liviana",
+       "livianas"
+      ],
+      "answer": "livianas",
+      "hint": "«Las mochilas» es femenino plural.",
+      "why": "«Livianas» concuerda en género y número.",
+      "key": "2-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué opción está bien escrita?",
+      "options": [
+       "Una historia interesante",
+       "Una historia interesanta",
+       "Una historia interesantes"
+      ],
+      "answer": "Una historia interesante",
+      "hint": "«Interesante» tiene la misma forma en masculino y en femenino singular.",
+      "why": "«Interesante» no cambia de género, pero sí tiene plural: «interesantes».",
+      "key": "2-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿En qué frase se dice cómo es algo sin comparar ni intensificar?",
+      "options": [
+       "La torre es más alta que la casa.",
+       "La torre es alta.",
+       "La torre es altísima."
+      ],
+      "answer": "La torre es alta.",
+      "hint": "No busques «más» ni «-ísima».",
+      "why": "«Alta» está en grado positivo.",
+      "key": "2-3"
+     }
+    ]
+   },
+   {
+    "name": "Grados y contrarios",
+    "lesson": "«Alto» describe. «Tan alto como» compara. «Altísimo» expresa una cualidad en grado máximo. El antónimo de «alto» es «bajo».",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué tipo de comparación hay en «Mi muñeco es tan alto como el tuyo»?",
+      "options": [
+       "Superioridad",
+       "Inferioridad",
+       "Igualdad"
+      ],
+      "answer": "Igualdad",
+      "hint": "Fíjate en «tan… como».",
+      "why": "«Tan alto como» indica que los dos miden lo mismo. Es una comparación de igualdad.",
+      "key": "3-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué grado tiene «resistente» en «El cinturón de judo es muy resistente»?",
+      "options": [
+       "Superlativo",
+       "Positivo",
+       "Comparativo"
+      ],
+      "answer": "Superlativo",
+      "hint": "«Muy» intensifica, no compara dos cosas.",
+      "why": "Es superlativo. «Muy resistente» y «resistentísima» intensifican la cualidad.",
+      "key": "3-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Si el camino no es ancho, ¿qué adjetivo expresa lo contrario?",
+      "options": [
+       "Largo",
+       "Estrecho",
+       "Lejano"
+      ],
+      "answer": "Estrecho",
+      "hint": "Piensa en cuánto espacio hay de un lado al otro.",
+      "why": "«Estrecho» es antónimo de «ancho».",
+      "key": "3-2"
+     }
+    ]
+   },
+   {
+    "name": "Descripciones",
+    "lesson": "Empieza por lo general. Luego añade detalles que puedas ver, oír u oler. «Al fondo» y «a la derecha» sitúan las cosas. El carácter de una persona se nota en cómo actúa.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué frase habla del carácter, no del aspecto?",
+      "options": [
+       "Lleva una gorra roja.",
+       "Es paciente y ayuda a sus amigos.",
+       "Tiene el pelo corto."
+      ],
+      "answer": "Es paciente y ayuda a sus amigos.",
+      "hint": "Carácter es cómo se comporta o cómo es por dentro.",
+      "why": "Ser paciente describe el carácter. La gorra y el pelo describen el aspecto.",
+      "key": "4-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué frase ordena los elementos de un lugar?",
+      "options": [
+       "Hay cosas bonitas.",
+       "Me gustan los parques.",
+       "Al fondo hay una fuente, a la derecha, dos bancos."
+      ],
+      "answer": "Al fondo hay una fuente, a la derecha, dos bancos.",
+      "hint": "Busca palabras que indican dónde está cada elemento.",
+      "why": "«Al fondo» y «a la derecha» ayudan a imaginar dónde está cada cosa.",
+      "key": "4-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué frase añade un sonido y un olor?",
+      "options": [
+       "Se oían pájaros y olía a hierba mojada.",
+       "La plaza era grande y circular.",
+       "Fuimos allí el sábado."
+      ],
+      "answer": "Se oían pájaros y olía a hierba mojada.",
+      "hint": "Busca algo que puedas oír y algo que puedas oler.",
+      "why": "Los pájaros se oyen y la hierba mojada se huele.",
+      "key": "4-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué frase explica para qué sirve el objeto?",
+      "options": [
+       "Es de metal.",
+       "Sirve para alumbrar el camino.",
+       "Tiene un botón redondo."
+      ],
+      "answer": "Sirve para alumbrar el camino.",
+      "hint": "El uso responde a «¿para qué?».",
+      "why": "Alumbrar es su función. Metal es el material y botón es una parte.",
+      "key": "4-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué versión ayuda más a imaginar la mochila?",
+      "options": [
+       "Es una cosa bonita.",
+       "Tiene cosas y la uso.",
+       "Es pequeña, verde y de tela. Tiene dos bolsillos y la uso para llevar libros."
+      ],
+      "answer": "Es pequeña, verde y de tela. Tiene dos bolsillos y la uso para llevar libros.",
+      "hint": "Busca forma o tamaño, material, partes y uso.",
+      "why": "Los detalles de tamaño, color, material y uso permiten imaginar la mochila.",
+      "key": "4-4"
+     }
+    ]
+   },
+   {
+    "name": "Minitest de Lengua",
+    "lesson": "Repasa en voz alta. ¿Qué palabra nombra algo? ¿Cuál dice cómo es? ¿Cómo cambia en plural? Inventa un ejemplo con «más… que» y otro con «muy».",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es un sustantivo propio?",
+      "options": [
+       "Montaña",
+       "Pirineos",
+       "Sendero"
+      ],
+      "answer": "Pirineos",
+      "hint": "Busca el nombre particular de un lugar.",
+      "why": "«Pirineos» es un nombre propio.",
+      "key": "5-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué sustantivo es colectivo?",
+      "options": [
+       "Pez",
+       "Peces",
+       "Banco, en «un banco de peces»"
+      ],
+      "answer": "Banco, en «un banco de peces»",
+      "hint": "Tiene que nombrar el grupo sin estar en plural.",
+      "why": "«Banco» está en singular y nombra un conjunto de peces.",
+      "key": "5-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Completa: «Los árboles son ___».",
+      "options": [
+       "frondosos",
+       "frondosa",
+       "frondosas"
+      ],
+      "answer": "frondosos",
+      "hint": "Busca masculino plural.",
+      "why": "«Frondosos» concuerda con «árboles».",
+      "key": "5-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué grado hay en «Este cómic es menos pesado que el otro»?",
+      "options": [
+       "Positivo",
+       "Comparativo de inferioridad",
+       "Superlativo"
+      ],
+      "answer": "Comparativo de inferioridad",
+      "hint": "Mira «menos… que».",
+      "why": "«Menos… que» indica comparativo de inferioridad.",
+      "key": "5-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué va bien después de presentar el lugar en una descripción?",
+      "options": [
+       "Un detalle que puedas ubicar con «al fondo»",
+       "Una lista de verbos en infinitivo",
+       "Una operación matemática"
+      ],
+      "answer": "Un detalle que puedas ubicar con «al fondo»",
+      "hint": "Ayuda al lector a orientarse dentro del lugar.",
+      "why": "Después de presentar el lugar, puedes ordenar lo que hay usando expresiones de posición.",
+      "key": "5-4"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué adjetivo está en superlativo?",
+      "options": [
+       "Ligero",
+       "Tan ligero como",
+       "Ligerísimo"
+      ],
+      "answer": "Ligerísimo",
+      "hint": "Busca la forma que intensifica sin comparar con otra cosa.",
+      "why": "«Ligerísimo» intensifica la cualidad y es superlativo.",
+      "key": "5-5"
+     }
+    ]
+   }
+  ],
+  "topic": "lengua",
+  "end": "Describe tu estantería de juguetes en tres frases. Usa dos adjetivos y explica dónde está cada personaje."
+ },
+ {
+  "id": "rocas",
+  "title": "Mi cuaderno de rocas",
+  "source": "science-geology.html",
+  "tags": [
+   "naturales",
+   "english"
+  ],
+  "rounds": [
+   {
+    "name": "Rocks and minerals",
+    "lesson": "A rock can contain several minerals. Granite contains quartz, feldspar and mica. Magma cools into igneous rock. Sediments become sedimentary rock. Heat and pressure can change a solid rock into metamorphic rock.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "Which three minerals can you see in granite?",
+      "options": [
+       "Quartz, feldspar and mica",
+       "Sand, water and salt",
+       "Marble, clay and chalk"
+      ],
+      "answer": "Quartz, feldspar and mica",
+      "hint": "Piensa en los granos claros, rosados y oscuros del granito.",
+      "why": "Granite is a rock made of minerals such as quartz, feldspar and mica.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "What happens when magma cools and becomes solid?",
+      "options": [
+       "It turns into sand",
+       "An igneous rock forms",
+       "It becomes a plant"
+      ],
+      "answer": "An igneous rock forms",
+      "hint": "Magma es roca fundida. Piensa en cómo se forma el granito.",
+      "why": "Cooling magma forms igneous rock. Granite cools slowly underground.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "A rock changes under heat and pressure without melting. What is it now?",
+      "options": [
+       "Metamorphic",
+       "Sedimentary",
+       "Magma"
+      ],
+      "answer": "Metamorphic",
+      "hint": "Sigue siendo sólida, pero cambia. «Metamorphosis» significa transformación.",
+      "why": "Heat and pressure change a solid rock into a metamorphic rock.",
+      "key": "0-2"
+     },
+     {
+      "kind": "match",
+      "prompt": "Relaciona cada roca con su familia.",
+      "pairs": [
+       [
+        "Granite",
+        "Igneous"
+       ],
+       [
+        "Sandstone",
+        "Sedimentary"
+       ],
+       [
+        "Marble",
+        "Metamorphic"
+       ]
+      ],
+      "hint": "Recuerda cómo se enfría el granito y cómo se unen los granos de arena.",
+      "why": "El granito se enfría, la arenisca se forma con sedimentos y el mármol procede de caliza transformada.",
+      "key": "0-3"
+     }
+    ]
+   },
+   {
+    "name": "Rock cycle",
+    "lesson": "Weathering rompe la roca. Erosion retira los fragmentos. Tras el transporte, deposition los deja en capas. La compactación y la cementación unen los granos. Si una roca se funde se forma magma.",
+    "qs": [
+     {
+      "kind": "order",
+      "prompt": "How can granite become sandstone? Tap the steps in order.",
+      "items": [
+       "Granite breaks into grains",
+       "Water carries the grains",
+       "Grains settle in layers",
+       "Pressure and minerals bind the grains"
+      ],
+      "hint": "Primero se rompe la roca. La última fase une los granos.",
+      "why": "Weathering breaks the rock. Grains travel, settle, compact and become cemented.",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Which process breaks rock into smaller pieces in the same place?",
+      "options": [
+       "Transport",
+       "Weathering",
+       "Deposition"
+      ],
+      "answer": "Weathering",
+      "hint": "La roca se rompe sin viajar. Piensa en el efecto del tiempo atmosférico.",
+      "why": "Weathering breaks rock down in place. Erosion removes the loose pieces.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "A river slows down and leaves sand on its bed. What is this called?",
+      "options": [
+       "Melting",
+       "Cooling",
+       "Deposition"
+      ],
+      "answer": "Deposition",
+      "hint": "El río deposita lo que llevaba.",
+      "why": "Deposition happens when particles settle. They can build layers over time.",
+      "key": "1-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "What must happen before a solid rock becomes magma?",
+      "options": [
+       "It melts",
+       "It freezes",
+       "It only cracks"
+      ],
+      "answer": "It melts",
+      "hint": "El magma es líquido o parcialmente líquido.",
+      "why": "Melting turns rock into magma. Cooling can turn it back into solid rock.",
+      "key": "1-3"
+     }
+    ]
+   }
+  ],
+  "topic": "geología",
+  "end": "Explica cómo se transforma una roca. Empieza en inglés con «First, the rock…»."
+ },
+ {
+  "id": "tiempo",
+  "title": "El portal del tiempo",
+  "source": "sociales-edad-media.html",
+  "tags": [
+   "sociales"
+  ],
+  "rounds": [
+   {
+    "name": "Los visigodos",
+    "lesson": "En 476 cayó el Imperio romano de Occidente. Los visigodos establecieron su capital en Toledo. Los nobles elegían al rey. Asocia Leovigildo con el territorio, Recaredo con la religión y Recesvinto con las leyes.",
+    "qs": [
+     {
+      "kind": "order",
+      "prompt": "Repara el reloj: pulsa estos hechos del más antiguo al más reciente.",
+      "items": [
+       "476 · Caída del Imperio romano de Occidente",
+       "711 · Batalla de Guadalete",
+       "1212 · Batalla de Las Navas de Tolosa",
+       "1492 · Conquista de Granada"
+      ],
+      "hint": "Primero termina la Edad Antigua. Granada va al final.",
+      "why": "El orden es 476, 711, 1212 y 1492. La Edad Media del cuaderno empieza en 476 y termina en 1492.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En una monarquía visigoda electiva, ¿quién elegía al rey?",
+      "options": [
+       "Un grupo de nobles",
+       "Toda la población mediante voto",
+       "Siempre heredaba el hijo mayor"
+      ],
+      "answer": "Un grupo de nobles",
+      "hint": "Electiva significa elegida, pero no era una democracia.",
+      "why": "Los nobles elegían al monarca. La elección podía generar disputas. Electiva no significa que votara toda la población.",
+      "key": "0-1"
+     },
+     {
+      "kind": "match",
+      "prompt": "Une cada rey visigodo con la pista que le corresponde.",
+      "pairs": [
+       [
+        "Leovigildo",
+        "Unidad territorial"
+       ],
+       [
+        "Recaredo",
+        "Conversión al catolicismo"
+       ],
+       [
+        "Recesvinto",
+        "Código de leyes común"
+       ]
+      ],
+      "hint": "Piensa en este orden: territorio, religión, leyes.",
+      "why": "Leovigildo se relaciona con el territorio. Recaredo, con el catolicismo. Recesvinto, con las leyes comunes.",
+      "key": "0-2"
+     },
+     {
+      "kind": "text",
+      "prompt": "Escribe la capital del reino visigodo.",
+      "answers": [
+       "Toledo"
+      ],
+      "answer": "Toledo",
+      "hint": "Empieza por T y hoy está en Castilla-La Mancha.",
+      "why": "La capital fue Toledo. La agricultura y la ganadería eran las principales actividades de su economía.",
+      "key": "0-3"
+     }
+    ]
+   },
+   {
+    "name": "Al-Ándalus",
+    "lesson": "En 711 fue derrotado el rey Rodrigo. Después llegaron los emiratos dependiente e independiente, el califato de Córdoba y las taifas. El califa tenía autoridad política y religiosa. Granada fue conquistada en 1492.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué ocurrió en la península en 711?",
+      "options": [
+       "La derrota de Rodrigo en Guadalete y el inicio de la conquista musulmana",
+       "La conquista de Granada por los Reyes Católicos",
+       "El comienzo del califato de Córdoba"
+      ],
+      "answer": "La derrota de Rodrigo en Guadalete y el inicio de la conquista musulmana",
+      "hint": "Es la fecha que conecta el final visigodo con al-Ándalus.",
+      "why": "En 711 los musulmanes derrotaron a Rodrigo en Guadalete. El califato de Córdoba comenzó en 929. Granada fue conquistada en 1492.",
+      "key": "1-0"
+     },
+     {
+      "kind": "order",
+      "prompt": "Ordena las cinco grandes etapas del esquema de al-Ándalus.",
+      "items": [
+       "Emirato dependiente",
+       "Emirato independiente",
+       "Califato de Córdoba",
+       "Taifas y dinastías norteafricanas",
+       "Reino nazarí de Granada"
+      ],
+      "hint": "Primero dependía de otro poder. Granada es la última etapa.",
+      "why": "Primero los dos emiratos. Después el califato. Luego las taifas y las dinastías norteafricanas. Por último, el reino nazarí de Granada.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Abderramán III se proclamó califa. ¿Qué poderes reunía?",
+      "options": [
+       "La autoridad política y religiosa",
+       "Solo el mando de los mercados",
+       "Solo la organización del ejército, sin autoridad religiosa"
+      ],
+      "answer": "La autoridad política y religiosa",
+      "hint": "El califa tenía dos tipos de autoridad.",
+      "why": "Abderramán III reunió autoridad política y religiosa en 929. Abderramán I había logrado antes la independencia política del emirato.",
+      "key": "1-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál fue el último reino musulmán peninsular y cuándo fue conquistado?",
+      "options": [
+       "El reino nazarí de Granada, en 1492",
+       "El reino visigodo de Toledo, en 476",
+       "El califato de Córdoba, en 1212"
+      ],
+      "answer": "El reino nazarí de Granada, en 1492",
+      "hint": "Piensa en la ciudad de la Alhambra.",
+      "why": "Los Reyes Católicos conquistaron el reino nazarí de Granada en 1492. Las Navas de Tolosa ocurrió antes, en 1212.",
+      "key": "1-3"
+     }
+    ]
+   },
+   {
+    "name": "La medina",
+    "lesson": "En la ciudad, el zoco era el mercado y la mezquita servía para rezar. Los mozárabes eran cristianos en al-Ándalus. Los muladíes se convirtieron al islam. Los mudéjares eran musulmanes en reinos cristianos.",
+    "qs": [
+     {
+      "kind": "match",
+      "prompt": "Un paseo por la medina: une cada lugar con su función.",
+      "pairs": [
+       [
+        "Zoco",
+        "Comprar y vender"
+       ],
+       [
+        "Mezquita",
+        "Rezar"
+       ],
+       [
+        "Alcázar",
+        "Residencia fortificada del gobernante"
+       ]
+      ],
+      "hint": "El mercado, la oración y el gobernante necesitan lugares distintos.",
+      "why": "El zoco es el mercado, la mezquita es el lugar de oración y el alcázar es una residencia palaciega fortificada.",
+      "key": "2-0"
+     },
+     {
+      "kind": "match",
+      "prompt": "Tres nombres parecidos: une cada persona con su definición.",
+      "pairs": [
+       [
+        "Mozárabe",
+        "Cristiano que mantiene su religión en al-Ándalus"
+       ],
+       [
+        "Muladí",
+        "Persona de origen cristiano convertida al islam"
+       ],
+       [
+        "Mudéjar",
+        "Musulmán que vive bajo gobierno cristiano"
+       ]
+      ],
+      "hint": "Pregunta qué religión practica la persona y quién gobierna el territorio.",
+      "why": "Mozárabe mantiene el cristianismo. Muladí se convierte al islam. Mudéjar practica el islam en territorio de gobierno cristiano.",
+      "key": "2-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Tu huerto necesita agua. ¿Qué aportación del legado andalusí te ayuda?",
+      "options": [
+       "Mejoras del regadío con acequias y norias",
+       "La construcción de vidrieras de colores",
+       "La elección del rey por los nobles"
+      ],
+      "answer": "Mejoras del regadío con acequias y norias",
+      "hint": "Busca algo que transporte o eleve agua.",
+      "why": "Las acequias conducen agua. Las norias ayudan a elevarla. El regadío fue parte del legado agrícola de al-Ándalus.",
+      "key": "2-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Un viajero dice: «Las tres culturas vivieron siempre en paz y con los mismos derechos». ¿Qué respondes?",
+      "options": [
+       "Hubo intercambios y convivencia, pero también desigualdades y conflictos",
+       "Es cierto: nunca hubo conflictos",
+       "Nunca compartieron ciudades ni conocimientos"
+      ],
+      "answer": "Hubo intercambios y convivencia, pero también desigualdades y conflictos",
+      "hint": "Cuidado con palabras como «siempre» y «nunca».",
+      "why": "Cristianos, musulmanes y judíos compartieron espacios y conocimientos. Las relaciones cambiaron con las épocas y también hubo conflictos y desigualdad.",
+      "key": "2-3"
+     }
+    ]
+   },
+   {
+    "name": "Sociedad medieval",
+    "lesson": "Recuerda Covadonga en 722, León en 910 y Las Navas de Tolosa en 1212. El rey podía conceder tierras a cambio de ayuda. La nobleza y el clero tenían privilegios. Los artesanos se agrupaban en gremios.",
+    "qs": [
+     {
+      "kind": "match",
+      "prompt": "Conecta cada fecha con su acontecimiento.",
+      "pairs": [
+       [
+        "722",
+        "Covadonga y el reino de Asturias"
+       ],
+       [
+        "910",
+        "Traslado de la capital a León"
+       ],
+       [
+        "1212",
+        "Batalla de Las Navas de Tolosa"
+       ]
+      ],
+      "hint": "Asturias aparece antes que León. Las Navas va al final de estas tres.",
+      "why": "Según la cronología del cuaderno: Covadonga, 722. Capital en León, 910. Las Navas de Tolosa, 1212. La expansión continuó durante siglos.",
+      "key": "3-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Un noble recibe un feudo a cambio de ayudar militarmente al rey. ¿Qué es ese feudo?",
+      "options": [
+       "Un territorio concedido a cambio de servicios",
+       "Un mercado de la ciudad",
+       "Un impuesto que solo paga el rey"
+      ],
+      "answer": "Un territorio concedido a cambio de servicios",
+      "hint": "No es una moneda ni un edificio: tiene tierras.",
+      "why": "El feudo era un territorio concedido a un noble a cambio de servicios. Los campesinos trabajaban sus tierras y entregaban rentas o parte de la cosecha.",
+      "key": "3-1"
+     },
+     {
+      "kind": "multi",
+      "prompt": "Elige los DOS estamentos privilegiados de la sociedad medieval.",
+      "options": [
+       "Nobleza",
+       "Clero",
+       "Campesinado",
+       "Burguesía"
+      ],
+      "answers": [
+       "Nobleza",
+       "Clero"
+      ],
+      "hint": "Tener mucho dinero no convertía automáticamente a alguien en privilegiado.",
+      "why": "Los estamentos privilegiados eran nobleza y clero. Campesinos y burgueses pertenecían a los no privilegiados, aunque algunos burgueses fueran ricos.",
+      "key": "3-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Los panaderos de una ciudad se agrupan para organizar su oficio. ¿Qué están formando?",
+      "options": [
+       "Un gremio",
+       "Un reino de taifas",
+       "Un ducado"
+      ],
+      "answer": "Un gremio",
+      "hint": "La clave es que comparten un oficio.",
+      "why": "Un gremio reunía a artesanos de un mismo oficio. La burguesía urbana incluía artesanos, comerciantes y banqueros.",
+      "key": "3-3"
+     }
+    ]
+   },
+   {
+    "name": "Arte y ciudades",
+    "lesson": "En el románico busca arcos redondos y muros gruesos. En el gótico, arcos apuntados y grandes vidrieras, como en León. La mezquita de Córdoba y la Alhambra de Granada son obras del arte andalusí.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "Una iglesia tiene arcos semicirculares, muros gruesos y ventanas pequeñas. ¿Qué estilo es?",
+      "options": [
+       "Románico",
+       "Gótico",
+       "Islámico con patios y fuentes"
+      ],
+      "answer": "Románico",
+      "hint": "Es un edificio robusto y deja entrar poca luz.",
+      "why": "El románico combina arcos de medio punto, muros gruesos y ventanas pequeñas. Se desarrolló especialmente en los siglos XI y XII.",
+      "key": "4-0"
+     },
+     {
+      "kind": "multi",
+      "prompt": "Elige las DOS pistas que mejor identifican una catedral gótica.",
+      "options": [
+       "Arcos apuntados",
+       "Grandes ventanales y vidrieras",
+       "Muros muy gruesos y ventanas pequeñas",
+       "Predominio de patios con fuentes y jardines"
+      ],
+      "answers": [
+       "Arcos apuntados",
+       "Grandes ventanales y vidrieras"
+      ],
+      "hint": "Piensa en altura y luz.",
+      "why": "El gótico destaca por los arcos apuntados, los grandes ventanales y las vidrieras. El románico es más macizo y tiene ventanas pequeñas.",
+      "key": "4-1"
+     },
+     {
+      "kind": "match",
+      "prompt": "Devuelve cada monumento a su ciudad.",
+      "pairs": [
+       [
+        "La Alhambra",
+        "Granada"
+       ],
+       [
+        "La gran mezquita del cuaderno",
+        "Córdoba"
+       ],
+       [
+        "Una catedral gótica del cuaderno",
+        "León"
+       ]
+      ],
+      "hint": "La Alhambra está en la ciudad del último reino nazarí.",
+      "why": "La Alhambra está en Granada. La mezquita, en Córdoba. Y León tiene una de las catedrales góticas citadas en el cuaderno.",
+      "key": "4-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Ves un patio con fuentes, decoración geométrica y arcos de herradura. ¿Qué estilo sugiere el conjunto?",
+      "options": [
+       "Arte islámico de al-Ándalus",
+       "Románico de muros gruesos",
+       "Gótico de grandes vidrieras"
+      ],
+      "answer": "Arte islámico de al-Ándalus",
+      "hint": "Usa las tres pistas juntas: patio, decoración y arco.",
+      "why": "Ese conjunto de rasgos caracteriza el arte islámico del cuaderno. Un arco de herradura aislado no basta: también se utilizó en otros estilos.",
+      "key": "4-3"
+     }
+    ]
+   }
+  ],
+  "topic": "historia",
+  "end": "Si viajases a la Edad Media, ¿qué pistas buscarías para saber dónde estás?"
+ },
+ {
+  "id": "llaves",
+  "title": "Las tres llaves",
+  "source": "mision-tres-llaves.html",
+  "tags": [
+   "lengua",
+   "mates",
+   "sociales"
+  ],
+  "rounds": [
+   {
+    "name": "La historia escondida",
+    "lesson": "Una leyenda combina tradición y fantasía. La idea principal resume lo que pasa. Busca también los sustantivos que nombran un grupo, como «manada».",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué tipo de texto es este?",
+      "options": [
+       "Una anécdota real",
+       "Una leyenda",
+       "Una noticia"
+      ],
+      "answer": "Una leyenda",
+      "hint": "Busca una tradición que mezcla un lugar real con elementos fantásticos.",
+      "why": "Es una leyenda: se transmite como tradición y mezcla elementos reales y fantásticos. Un cuento también narra una historia, pero no necesita presentarse como tradición de un lugar.",
+      "reading": "Cuentan en un pueblo de la sierra que una dragona duerme bajo el monte. Cuando bosteza, la niebla cubre las casas. Los abuelos llevan generaciones contando esta historia para explicar la niebla.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal?",
+      "options": [
+       "Leo tiene muchos amigos.",
+       "Había un cartel en el bosque.",
+       "Un grupo colabora para cuidar el río."
+      ],
+      "answer": "Un grupo colabora para cuidar el río.",
+      "hint": "Elige la idea que resume todo lo que ocurre, no solo un detalle.",
+      "why": "Limpiar juntos y animar a cuidar el río resume el texto completo.",
+      "reading": "Al llegar al bosque, Leo encontró basura junto al río. Llamó a sus amigos y juntos limpiaron la orilla. Después pusieron un cartel para recordar a los visitantes que cuidaran el lugar.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el análisis correcto de «bibliotecas»?",
+      "options": [
+       "Común, concreto, individual, contable, femenino y plural.",
+       "Propio, concreto, colectivo, femenino y plural.",
+       "Común, abstracto, individual, masculino y singular."
+      ],
+      "answer": "Común, concreto, individual, contable, femenino y plural.",
+      "hint": "¿Nombra algo que puedes percibir? ¿Una biblioteca nombra un grupo de bibliotecas?",
+      "why": "Bibliotecas es común, concreto, individual, contable, femenino y plural. Estar en plural no convierte un sustantivo en colectivo.",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué sustantivo es colectivo?",
+      "options": [
+       "Árboles",
+       "Bosque",
+       "Alegría"
+      ],
+      "answer": "Bosque",
+      "hint": "Un colectivo nombra un conjunto aunque esté en singular.",
+      "why": "Bosque es colectivo porque nombra un conjunto de árboles. Árboles es individual en plural. Alegría es abstracto.",
+      "key": "0-3"
+     }
+    ]
+   },
+   {
+    "name": "La anécdota",
+    "lesson": "Una anécdota cuenta algo curioso que pasó de verdad. Empieza con mayúscula, separa con comas los elementos de una lista y usa punto al terminar. Deduce las palabras nuevas por lo que las rodea.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué mensaje está escrito correctamente?",
+      "options": [
+       "el sábado, iremos a toledo llevaremos agua fruta y pan",
+       "El sábado iremos a Toledo. Llevaremos agua, fruta y pan.",
+       "El Sábado iremos a toledo. Llevaremos, agua fruta y pan."
+      ],
+      "answer": "El sábado iremos a Toledo. Llevaremos agua, fruta y pan.",
+      "hint": "Mayúscula al empezar y en nombres propios. Comas para separar elementos de una lista.",
+      "why": "Toledo es un nombre propio. Sábado se escribe con minúscula. El punto separa las oraciones y las comas ordenan la enumeración.",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "«Gabri fue tenaz. Repitió la escena varias veces hasta que salió bien». ¿Qué significa tenaz?",
+      "options": [
+       "Que se rinde enseguida",
+       "Que tiene mucho sueño",
+       "Que persevera para conseguir algo"
+      ],
+      "answer": "Que persevera para conseguir algo",
+      "hint": "El resto de la frase te da la pista.",
+      "why": "Una persona tenaz sigue intentándolo cuando encuentra una dificultad.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "«Ayer, en el recreo, fui a chutar y se me salió la zapatilla. ¡Todos nos reímos!». Si cuentas algo que te ocurrió de verdad, es…",
+      "options": [
+       "Una anécdota",
+       "Una leyenda",
+       "Un cuento fantástico"
+      ],
+      "answer": "Una anécdota",
+      "hint": "Es un suceso breve, real y curioso de tu vida.",
+      "why": "Una anécdota cuenta un hecho real, breve y curioso. En esta clasificación escolar es un texto no literario. El cuento y la leyenda son literarios.",
+      "key": "1-2"
+     }
+    ]
+   },
+   {
+    "name": "Las medidas",
+    "lesson": "Antes de calcular, piensa en el tamaño real. Un metro son 100 centímetros. Un kilómetro son 1.000 metros. Suma solo cantidades que estén en la misma unidad.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué pareja de medidas es razonable?",
+      "options": [
+       "Una jirafa: 5 cm, un clip: 1 kg.",
+       "Una jirafa: 5 km, un clip: 1 t.",
+       "Una jirafa: 5 m, un clip: 1 g."
+      ],
+      "answer": "Una jirafa: 5 m, un clip: 1 g.",
+      "hint": "Imagina ambos objetos delante de ti.",
+      "why": "Una jirafa puede medir unos 5 metros. Un clip pesa aproximadamente 1 gramo: usamos unidades adecuadas al tamaño o masa.",
+      "key": "2-0"
+     },
+     {
+      "kind": "number",
+      "prompt": "Tu camino de bloques hasta la cueva mide 350 cm. ¿Cuántos metros son?",
+      "answer": "3.5",
+      "hint": "100 cm = 1 m. Para pasar de centímetros a metros, divide entre 100.",
+      "why": "350 ÷ 100 = 3,5 m. Puedes escribir decimales con coma o con punto.",
+      "unit": "m",
+      "key": "2-1"
+     },
+     {
+      "kind": "number",
+      "prompt": "Con Preta caminas 2 km y luego otros 450 m. ¿Cuántos metros recorréis en total?",
+      "answer": "2450",
+      "hint": "Primero convierte los kilómetros: 1 km = 1.000 m.",
+      "why": "2 km = 2.000 m. 2.000 + 450 = 2.450 m.",
+      "unit": "m",
+      "key": "2-2"
+     }
+    ]
+   },
+   {
+    "name": "La muralla",
+    "lesson": "En una escala 1 a 5.000, cada centímetro equivale a 5.000 centímetros reales. Para hallar un lado de un polígono regular, divide el perímetro entre el número de lados. Suma los giros en el mismo sentido.",
+    "qs": [
+     {
+      "kind": "number",
+      "prompt": "A escala 1:5.000, un camino mide 3 cm en el mapa. ¿Cuántos metros mide en realidad?",
+      "answer": "150",
+      "hint": "Multiplica 3 × 5.000 para obtener centímetros reales. Después divide entre 100.",
+      "why": "3 × 5.000 = 15.000 cm. Al dividir entre 100, obtenemos 150 m. Recuerda: 15.000 cm no son 15 m.",
+      "unit": "m",
+      "key": "3-0"
+     },
+     {
+      "kind": "number",
+      "prompt": "Una muralla tiene forma de hexágono regular y un perímetro de 24 m. ¿Cuánto mide cada lado?",
+      "answer": "4",
+      "hint": "Un hexágono regular tiene 6 lados iguales. Reparte el perímetro entre ellos.",
+      "why": "24 ÷ 6 = 4 m por lado. Para comprobarlo: 6 × 4 = 24 m.",
+      "unit": "m",
+      "key": "3-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Giras la cámara 90° y luego otros 40° en el mismo sentido. ¿Qué ángulo has girado en total?",
+      "options": [
+       "50°, agudo",
+       "130°, obtuso",
+       "180°, llano"
+      ],
+      "answer": "130°, obtuso",
+      "hint": "Suma los giros. Un ángulo obtuso mide más de 90° y menos de 180°.",
+      "why": "90° + 40° = 130°: obtuso. Agudo: menos de 90°. Recto: 90°. Llano: 180°.",
+      "key": "3-2"
+     }
+    ]
+   },
+   {
+    "name": "El reino de Toledo",
+    "lesson": "En 476 cayó el Imperio romano de Occidente. Los visigodos gobernaron desde Toledo. Une en tu cabeza a Leovigildo con el territorio, a Recaredo con la religión y a Recesvinto con las leyes.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué ocurrió en el año 476 d. C.?",
+      "options": [
+       "Cayó el Imperio romano de Occidente, se sitúa ahí el inicio de la Edad Media.",
+       "Se libró la batalla de Guadalete.",
+       "Recaredo unificó la religión del reino."
+      ],
+      "answer": "Cayó el Imperio romano de Occidente, se sitúa ahí el inicio de la Edad Media.",
+      "hint": "Es el cambio de etapa histórica con el que empieza el tema.",
+      "why": "En 476 cayó el Imperio romano de Occidente. Esa fecha se usa para marcar el comienzo de la Edad Media.",
+      "key": "4-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo se organizaba el reino visigodo?",
+      "options": [
+       "Capital en Roma y provincias gobernadas por cónsules.",
+       "Capital en Toledo, un rey y ducados dirigidos por duques.",
+       "Capital en Córdoba y gobierno sin rey."
+      ],
+      "answer": "Capital en Toledo, un rey y ducados dirigidos por duques.",
+      "hint": "Recuerda la ciudad principal y la relación ducado → duque.",
+      "why": "Toledo era la capital. El rey gobernaba el reino y los duques dirigían los ducados.",
+      "key": "4-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué combinación es correcta?",
+      "options": [
+       "Leovigildo: leyes, Recaredo: territorio, Recesvinto: religión.",
+       "Leovigildo: religión, Recaredo: leyes, Recesvinto: territorio.",
+       "Leovigildo: territorio, Recaredo: religión, Recesvinto: leyes."
+      ],
+      "answer": "Leovigildo: territorio, Recaredo: religión, Recesvinto: leyes.",
+      "hint": "Recuerda el orden: territorio → religión → leyes.",
+      "why": "Leovigildo impulsó la unidad territorial. Recaredo, la unidad religiosa. Recesvinto, un código de leyes común.",
+      "key": "4-2"
+     }
+    ]
+   },
+   {
+    "name": "El final del reino",
+    "lesson": "Los nobles elegían al rey visigodo. Había privilegios y la economía dependía del campo. En 711 el rey Rodrigo fue derrotado en Guadalete.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué afirmación describe la sociedad visigoda?",
+      "options": [
+       "Era desigual, rey, nobles y obispos eran privilegiados, y predominaban agricultura y ganadería.",
+       "Todos tenían los mismos privilegios y vivían del gran comercio.",
+       "Los campesinos elegían al rey y no había artesanos."
+      ],
+      "answer": "Era desigual, rey, nobles y obispos eran privilegiados, y predominaban agricultura y ganadería.",
+      "hint": "Piensa en la pirámide social de la presentación.",
+      "why": "Era una sociedad jerarquizada. Campesinos, artesanos y comerciantes no eran privilegiados. El comercio era escaso y también se practicaba el trueque.",
+      "key": "5-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué significa «monarquía electiva» en el reino visigodo?",
+      "options": [
+       "El hijo mayor heredaba siempre.",
+       "Los nobles elegían al rey, lo que podía provocar disputas por el poder.",
+       "Toda la población votaba al rey."
+      ],
+      "answer": "Los nobles elegían al rey, lo que podía provocar disputas por el poder.",
+      "hint": "Electiva significa que alguien elige. ¿Quién tenía ese poder?",
+      "why": "Los nobles elegían al monarca. El trono no pasaba automáticamente al hijo del rey y podían surgir enfrentamientos.",
+      "key": "5-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué ocurrió en 711 en la batalla de Guadalete?",
+      "options": [
+       "Los romanos fundaron Toledo.",
+       "Leovigildo derrotó a los suevos.",
+       "Un ejército musulmán derrotó al rey Rodrigo y comenzó el final del reino visigodo."
+      ],
+      "answer": "Un ejército musulmán derrotó al rey Rodrigo y comenzó el final del reino visigodo.",
+      "hint": "Relaciona 711 con Rodrigo y la llegada desde el norte de África.",
+      "why": "Tras cruzar el estrecho, los musulmanes derrotaron a Rodrigo en Guadalete. Después conquistaron gran parte de la península, que pasó a formar parte de al-Ándalus.",
+      "key": "5-2"
+     }
+    ]
+   }
+  ],
+  "topic": "repaso",
+  "end": "Cuenta algo divertido que os pasó a Dudu y a ti. Di dónde estabais, qué ocurrió y cómo acabó."
+ },
+ {
+  "id": "expedicion",
+  "title": "Expedición 5.º",
+  "source": "expedicion-5-primaria.html",
+  "tags": [
+   "mates",
+   "sociales",
+   "naturales",
+   "english",
+   "lengua"
+  ],
+  "rounds": [
+   {
+    "name": "Campamento base",
+    "lesson": "Roma empezó a conquistar la península en 218 a. C. En Science, recuerda que las hojas absorben dióxido de carbono en la fotosíntesis. España tiene 17 comunidades autónomas.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿En qué año empezó la conquista romana de la Península Ibérica?",
+      "options": [
+       "En el año 218 a.C.",
+       "En el año 476 d.C.",
+       "En el año 1492"
+      ],
+      "answer": "En el año 218 a.C.",
+      "hint": "Fue antes de Cristo y al principio de la segunda guerra púnica.",
+      "why": "Los romanos desembarcaron en Ampurias en el 218 a.C., durante la Segunda Guerra Púnica. Tardaron casi 200 años en dominarla entera.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo llamaban los romanos a la Península Ibérica?",
+      "options": [
+       "Galia",
+       "Hispania",
+       "Britania"
+      ],
+      "answer": "Hispania",
+      "hint": "Busca un nombre parecido a España.",
+      "why": "Los romanos llamaron Hispania a la península ibérica. De ese nombre viene «España».",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Where does most photosynthesis take place in a plant?",
+      "options": [
+       "The roots",
+       "The leaves",
+       "The stem"
+      ],
+      "answer": "The leaves",
+      "hint": "Look for the green parts that catch light.",
+      "why": "Leaves have chlorophyll, the green substance that captures sunlight.",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué gas absorbe la planta del aire para hacer la fotosíntesis?",
+      "options": [
+       "Oxígeno",
+       "Nitrógeno",
+       "Dióxido de carbono"
+      ],
+      "answer": "Dióxido de carbono",
+      "hint": "Es el gas que expulsamos al respirar.",
+      "why": "Absorbe dióxido de carbono (CO₂) y suelta oxígeno. Por eso las plantas limpian el aire.",
+      "key": "0-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuántas comunidades autónomas tiene España?",
+      "options": [
+       "15",
+       "17",
+       "19"
+      ],
+      "answer": "17",
+      "hint": "Cuenta solo comunidades, sin las dos ciudades autónomas.",
+      "why": "17 comunidades autónomas más 2 ciudades autónomas: Ceuta y Melilla.",
+      "key": "0-4"
+     }
+    ]
+   },
+   {
+    "name": "Primer ascenso",
+    "lesson": "Orienta el mapa con Portugal al oeste. Para calcular, multiplica antes de sumar. Recuerda el pasado de go y el planeta más cercano al Sol.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué país limita con España por el oeste?",
+      "options": [
+       "Francia",
+       "Portugal",
+       "Marruecos"
+      ],
+      "answer": "Portugal",
+      "hint": "Busca el país con capital en Lisboa.",
+      "why": "Portugal está al oeste. Los dos países comparten la península ibérica.",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En tu juego consigues 7 cofres de 8 gemas y 6 gemas sueltas. ¿Cuánto es 7 × 8 + 6?",
+      "options": [
+       "62",
+       "98",
+       "56"
+      ],
+      "answer": "62",
+      "hint": "Primero multiplica y después suma.",
+      "why": "Primero la multiplicación (7×8=56) y después la suma: 56+6=62. El orden importa.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "What is the past simple of the verb “go”?",
+      "options": [
+       "goed",
+       "went",
+       "gone"
+      ],
+      "answer": "went",
+      "hint": "Recuerda «Yesterday I … to school».",
+      "why": "“Went” is the past simple. “gone” is the past participle (I have gone).",
+      "key": "1-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el planeta más cercano al Sol?",
+      "options": [
+       "Venus",
+       "Mercurio",
+       "Marte"
+      ],
+      "answer": "Mercurio",
+      "hint": "Su nombre también es el de un metal.",
+      "why": "Mercurio. Es el más pequeño y da una vuelta al Sol en solo 88 días.",
+      "key": "1-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuánto es 1.000 − 375?",
+      "options": [
+       "725",
+       "625",
+       "635"
+      ],
+      "answer": "625",
+      "hint": "Desde 375, sube hasta 400 y luego hasta mil.",
+      "why": "1.000 − 375 = 625. Truco: 375 + 625 = 1.000.",
+      "key": "1-4"
+     }
+    ]
+   },
+   {
+    "name": "Pueblos y palabras",
+    "lesson": "Sevilla está en Andalucía. La densidad compara habitantes y superficie. En una oración, separa el sujeto de lo que se dice de él. Practica el plural de «pez».",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿En qué comunidad autónoma está Sevilla?",
+      "options": [
+       "Extremadura",
+       "Andalucía",
+       "Murcia"
+      ],
+      "answer": "Andalucía",
+      "hint": "Está al sur y también incluye Córdoba y Granada.",
+      "why": "Andalucía, la comunidad con más población de España y con 8 provincias.",
+      "key": "2-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "La densidad de población mide…",
+      "options": [
+       "Cuántos habitantes viven en cada km²",
+       "Cuánta gente nace cada año",
+       "Cuántas ciudades tiene un país"
+      ],
+      "answer": "Cuántos habitantes viven en cada km²",
+      "hint": "Compara los habitantes con la superficie.",
+      "why": "Se calcula dividiendo los habitantes entre la superficie. Madrid tiene una densidad altísima. Soria, bajísima.",
+      "key": "2-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En «Gabri practica capoeira el sábado», ¿cuál es el sujeto?",
+      "options": [
+       "Gabri",
+       "practica capoeira",
+       "el sábado"
+      ],
+      "answer": "Gabri",
+      "hint": "¿Quién practica capoeira?",
+      "why": "El sujeto es Gabri. El resto de la oración cuenta lo que hace y cuándo.",
+      "key": "2-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En «Mis amigos comieron pizza», ¿cuál es el predicado?",
+      "options": [
+       "Mis amigos",
+       "comieron pizza",
+       "pizza"
+      ],
+      "answer": "comieron pizza",
+      "hint": "Quita el sujeto. ¿Qué se dice de él?",
+      "why": "«Comieron pizza» explica lo que hicieron mis amigos. Es el predicado de esta oración.",
+      "key": "2-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el plural de «lápiz»?",
+      "options": [
+       "lápizes",
+       "lápices",
+       "lápiz"
+      ],
+      "answer": "lápices",
+      "hint": "Recuerda el cambio de pez a peces.",
+      "why": "Las palabras acabadas en -z cambian la z por c antes de -es: pez → peces, luz → luces.",
+      "key": "2-4"
+     }
+    ]
+   },
+   {
+    "name": "Noticias del cielo",
+    "lesson": "Huevo y huella llevan h. Un adverbio puede decir cómo sucede algo. Una noticia cuenta un hecho de actualidad. El Sol emite luz propia y Marte tiene suelo rojizo.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+       "ueso",
+       "hueso",
+       "gueso"
+      ],
+      "answer": "hueso",
+      "hint": "Piensa en huevo y huella.",
+      "why": "Se escriben con h las palabras que empiezan por ue-: hueso, huevo, huerta, huella.",
+      "key": "3-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En «Gabri corre rápidamente», ¿cuál es el adverbio?",
+      "options": [
+       "Gabri",
+       "corre",
+       "rápidamente"
+      ],
+      "answer": "rápidamente",
+      "hint": "Busca la palabra que indica cómo corre.",
+      "why": "El adverbio acompaña al verbo y dice cómo, cuándo o dónde. Los de modo suelen acabar en -mente.",
+      "key": "3-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué es una noticia?",
+      "options": [
+       "Un texto que informa de un hecho real y actual",
+       "Un cuento inventado",
+       "Una carta a un amigo"
+      ],
+      "answer": "Un texto que informa de un hecho real y actual",
+      "hint": "Un periódico cuenta algo que acaba de suceder.",
+      "why": "Una noticia responde a: qué, quién, cuándo, dónde, por qué y cómo. Las famosas 6 preguntas del periodista.",
+      "key": "3-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "El Sol es una estrella. ¿Verdadero o falso?",
+      "options": [
+       "Verdadero",
+       "Falso"
+      ],
+      "answer": "Verdadero",
+      "hint": "Piensa si produce luz propia.",
+      "why": "Verdadero: una bola gigante de gas que produce su propia luz y calor. Los planetas no brillan solos, reflejan la luz.",
+      "key": "3-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué planeta se conoce como «el planeta rojo»?",
+      "options": [
+       "Júpiter",
+       "Marte",
+       "Saturno"
+      ],
+      "answer": "Marte",
+      "hint": "Su color recuerda al óxido.",
+      "why": "Marte. Su suelo tiene óxido de hierro: literalmente está oxidado, y por eso se ve rojo.",
+      "key": "3-4"
+     }
+    ]
+   },
+   {
+    "name": "Decimales y fracciones",
+    "lesson": "2,5 equivale a 2,50. Alinea las comas antes de sumar. Para comparar fracciones, usa el mismo denominador. Para calcular la mitad, divide entre dos.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo se lee el número 3,45?",
+      "options": [
+       "Tres coma cuarenta y cinco décimas",
+       "Tres unidades y cuarenta y cinco centésimas",
+       "Tres unidades y cuarenta y cinco milésimas"
+      ],
+      "answer": "Tres unidades y cuarenta y cinco centésimas",
+      "hint": "Cuenta las cifras tras la coma.",
+      "why": "Dos cifras detrás de la coma = centésimas. Una cifra = décimas. Tres = milésimas.",
+      "key": "4-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuánto es 2,5 + 1,75?",
+      "options": [
+       "4,25",
+       "3,25",
+       "4,20"
+      ],
+      "answer": "4,25",
+      "hint": "Alinea las comas y escribe 2,50.",
+      "why": "Coloca las comas una debajo de otra: 2,50 + 1,75 = 4,25. Añadir el cero ayuda.",
+      "key": "4-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuánto es 6,4 × 10?",
+      "options": [
+       "0,64",
+       "64",
+       "640"
+      ],
+      "answer": "64",
+      "hint": "Desplaza la coma un lugar a la derecha.",
+      "why": "Multiplicar por 10 mueve la coma un lugar a la derecha. Por 100, dos lugares.",
+      "key": "4-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué fracción es mayor: 3/4 o 2/3?",
+      "options": [
+       "3/4",
+       "2/3",
+       "Son iguales"
+      ],
+      "answer": "3/4",
+      "hint": "Compara 9/12 con 8/12.",
+      "why": "3/4 = 0,75 y 2/3 ≈ 0,67. Truco: pásalas a decimal dividiendo arriba entre abajo.",
+      "key": "4-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Tenéis 48 cartas de criaturas. Si le das la mitad a Dudu, ¿cuántas cartas le das?",
+      "options": [
+       "12",
+       "24",
+       "36"
+      ],
+      "answer": "24",
+      "hint": "Parte 48 en dos grupos iguales.",
+      "why": "La mitad de 48 son 24. Para hallar una fracción de un número: divides por el de abajo y multiplicas por el de arriba.",
+      "key": "4-4"
+     }
+    ]
+   },
+   {
+    "name": "Potencias y múltiplos",
+    "lesson": "Los múltiplos salen de la tabla de multiplicar. Un divisor reparte sin dejar resto. En 3² hay dos factores iguales, así que 3² = 3 × 3.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Cuánto es 3/5 de 45?",
+      "options": [
+       "27",
+       "15",
+       "9"
+      ],
+      "answer": "27",
+      "hint": "Divide entre cinco y toma tres partes.",
+      "why": "Cada quinto vale 9. Por tanto, tres quintos son 3 × 9 = 27.",
+      "key": "5-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el mínimo común múltiplo (m.c.m.) de 4 y 6?",
+      "options": [
+       "24",
+       "12",
+       "10"
+      ],
+      "answer": "12",
+      "hint": "Escribe las dos tablas y busca el primer resultado positivo repetido.",
+      "why": "Múltiplos de 4: 4, 8, 12… De 6: 6, 12… El primero que comparten es 12.",
+      "key": "5-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál de estos números no es divisor de 12?",
+      "options": [
+       "3",
+       "4",
+       "5"
+      ],
+      "answer": "5",
+      "hint": "Hay uno que deja resto al dividir 12.",
+      "why": "Los divisores de 12 son 1, 2, 3, 4, 6 y 12. El 5 no cabe en 12 un número exacto de veces.",
+      "key": "5-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuánto vale 5²?",
+      "options": [
+       "10",
+       "25",
+       "52"
+      ],
+      "answer": "25",
+      "hint": "El exponente dice cuántos factores hay.",
+      "why": "5² significa 5 × 5 = 25. No es 5 × 2: es el 5 multiplicado dos veces por sí mismo.",
+      "key": "5-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuánto vale 10³?",
+      "options": [
+       "30",
+       "100",
+       "1.000"
+      ],
+      "answer": "1.000",
+      "hint": "Multiplica tres dieces.",
+      "why": "10 × 10 × 10 = 1.000. Truco rápido: el exponente te dice cuántos ceros lleva.",
+      "key": "5-4"
+     }
+    ]
+   },
+   {
+    "name": "Medidas de la montaña",
+    "lesson": "El perímetro mide el borde y el área mide la superficie. Una hora son 60 minutos. Un litro equivale a 1.000 mililitros. Convierte a la misma unidad antes de operar.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "Una viñeta rectangular mide 8 cm de largo por 5 cm de ancho. ¿Cuál es su área?",
+      "options": [
+       "13 cm²",
+       "26 cm²",
+       "40 cm²"
+      ],
+      "answer": "40 cm²",
+      "hint": "Multiplica el largo por el ancho.",
+      "why": "Área = base × altura = 8 × 5 = 40 cm². El área siempre va en unidades cuadradas.",
+      "key": "6-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "El tatami de tus figuras es un cuadrado de 7 cm de lado. ¿Cuál es su perímetro?",
+      "options": [
+       "14 cm",
+       "28 cm",
+       "49 cm"
+      ],
+      "answer": "28 cm",
+      "hint": "Recorre sus cuatro lados.",
+      "why": "El perímetro es la suma de los lados: 7 × 4 = 28 cm. Si fuera el área, sería 49 cm².",
+      "key": "6-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Gabri compra 3 tomos de manga de 12,50 € cada uno y paga con 50 €. ¿Cuánto le devuelven?",
+      "options": [
+       "12,50 €",
+       "17,50 €",
+       "10,00 €"
+      ],
+      "answer": "12,50 €",
+      "hint": "Calcula el coste de los tres antes de restarlo de 50.",
+      "why": "3 × 12,50 = 37,50 €. Y 50 − 37,50 = 12,50 €. Dos pasos: primero el gasto, luego la vuelta.",
+      "key": "6-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Un tren sale a las 9:45 y tarda 2 horas y 30 minutos. ¿A qué hora llega?",
+      "options": [
+       "11:15",
+       "12:15",
+       "12:75"
+      ],
+      "answer": "12:15",
+      "hint": "Suma dos horas y luego media hora.",
+      "why": "9:45 + 2 h = 11:45, y +30 min = 12:15. Ojo: las horas van de 60 en 60, no de 100 en 100.",
+      "key": "6-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuántos mililitros hay en 2,5 litros?",
+      "options": [
+       "250 ml",
+       "2.500 ml",
+       "25.000 ml"
+      ],
+      "answer": "2.500 ml",
+      "hint": "Un litro tiene mil mililitros.",
+      "why": "1 litro = 1.000 ml, así que 2,5 × 1.000 = 2.500 ml. Una botella grande y media.",
+      "key": "6-4"
+     }
+    ]
+   },
+   {
+    "name": "Ríos y cumbres",
+    "lesson": "El Tajo pasa por Toledo y Lisboa. El Ebro pasa por Zaragoza. El Teide está en Canarias y el Mulhacén en Sierra Nevada. Los Pirineos se alzan al noreste.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el río más largo de la península ibérica contando todo su recorrido?",
+      "options": [
+       "El Ebro",
+       "El Tajo",
+       "El Guadalquivir"
+      ],
+      "answer": "El Tajo",
+      "hint": "Pasa por Toledo y llega a Lisboa.",
+      "why": "El Tajo, con más de 1.000 km. Nace en Teruel, pasa por Toledo y desemboca en Lisboa.",
+      "key": "7-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué río pasa por Zaragoza?",
+      "options": [
+       "El Ebro",
+       "El Duero",
+       "El Segura"
+      ],
+      "answer": "El Ebro",
+      "hint": "Desemboca en el Mediterráneo y da nombre a un delta.",
+      "why": "El Ebro pasa por Zaragoza y desemboca en el Mediterráneo formando un delta.",
+      "key": "7-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el pico más alto de España?",
+      "options": [
+       "El Mulhacén",
+       "El Teide",
+       "El Aneto"
+      ],
+      "answer": "El Teide",
+      "hint": "Es un volcán de Tenerife.",
+      "why": "El Teide es un volcán de Tenerife y la montaña más alta de España.",
+      "key": "7-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Y el pico más alto de la Península (sin contar las islas)?",
+      "options": [
+       "El Mulhacén",
+       "El Aneto",
+       "El Naranjo de Bulnes"
+      ],
+      "answer": "El Mulhacén",
+      "hint": "Búscalo en Sierra Nevada.",
+      "why": "El Mulhacén (3.479 m), en Sierra Nevada, Granada. El Aneto es el más alto de los Pirineos.",
+      "key": "7-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué cordillera separa España de Francia?",
+      "options": [
+       "Los Alpes",
+       "Los Pirineos",
+       "La Cordillera Cantábrica"
+      ],
+      "answer": "Los Pirineos",
+      "hint": "Busca la frontera del noreste.",
+      "why": "Los Pirineos, unos 430 km de frontera natural. Andorra está justo en medio.",
+      "key": "7-4"
+     }
+    ]
+   },
+   {
+    "name": "Relieve y clima",
+    "lesson": "El Sistema Central divide la Meseta. El Volga está en Rusia. El Atlántico baña Galicia. El clima mediterráneo tiene veranos secos. El pluviómetro recoge la lluvia.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué sistema montañoso atraviesa la Meseta por el centro y la divide en dos?",
+      "options": [
+       "El Sistema Ibérico",
+       "El Sistema Central",
+       "Sierra Morena"
+      ],
+      "answer": "El Sistema Central",
+      "hint": "Fíjate en el nombre que indica el centro.",
+      "why": "El Sistema Central, con Gredos y Guadarrama. Separa la submeseta norte de la sur.",
+      "key": "8-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el río más largo de Europa?",
+      "options": [
+       "El Danubio",
+       "El Rin",
+       "El Volga"
+      ],
+      "answer": "El Volga",
+      "hint": "Desemboca en el mar Caspio.",
+      "why": "El Volga, en Rusia: 3.530 km. El Danubio es el segundo y atraviesa 10 países.",
+      "key": "8-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué océano baña las costas de Galicia?",
+      "options": [
+       "El Atlántico",
+       "El Mediterráneo",
+       "El Ártico"
+      ],
+      "answer": "El Atlántico",
+      "hint": "Está entre Europa y América.",
+      "why": "El océano Atlántico baña la costa occidental de Galicia.",
+      "key": "8-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué clima tiene veranos secos y calurosos e inviernos suaves, típico del litoral mediterráneo?",
+      "options": [
+       "Clima oceánico",
+       "Clima mediterráneo",
+       "Clima de montaña"
+      ],
+      "answer": "Clima mediterráneo",
+      "hint": "Su nombre coincide con el de un mar.",
+      "why": "El mediterráneo. El oceánico (norte) es húmedo todo el año y con temperaturas más suaves.",
+      "key": "8-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué instrumento mide la cantidad de lluvia caída?",
+      "options": [
+       "El termómetro",
+       "El pluviómetro",
+       "La veleta"
+      ],
+      "answer": "El pluviómetro",
+      "hint": "«Pluvia» significa lluvia.",
+      "why": "El pluviómetro. «Pluvia» significa lluvia en latín. La veleta marca la dirección del viento.",
+      "key": "8-4"
+     }
+    ]
+   },
+   {
+    "name": "La vida en la cima",
+    "lesson": "La sangre circula por los vasos sanguíneos. El intestino delgado absorbe nutrientes. Las plantas producen alimento y los mamíferos dan leche a sus crías.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué aparato se encarga de transportar la sangre por todo el cuerpo?",
+      "options": [
+       "El aparato respiratorio",
+       "El aparato circulatorio",
+       "El aparato digestivo"
+      ],
+      "answer": "El aparato circulatorio",
+      "hint": "Busca la palabra relacionada con circular.",
+      "why": "El circulatorio: corazón, arterias, venas y capilares. El corazón late unas 100.000 veces al día.",
+      "key": "9-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuántos huesos tiene aproximadamente el esqueleto de una persona adulta?",
+      "options": [
+       "106",
+       "206",
+       "306"
+      ],
+      "answer": "206",
+      "hint": "Se acerca a doscientos.",
+      "why": "206. Un bebé nace con unos 300, pero muchos se van uniendo al crecer.",
+      "key": "9-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿En qué órgano se absorben la mayoría de los nutrientes de los alimentos?",
+      "options": [
+       "En el estómago",
+       "En el intestino delgado",
+       "En el hígado"
+      ],
+      "answer": "En el intestino delgado",
+      "hint": "Busca el tramo del intestino que tiene muchas vellosidades.",
+      "why": "En el intestino delgado, que mide unos 7 metros y está lleno de vellosidades para absorber mejor.",
+      "key": "9-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En una cadena alimentaria, ¿quiénes son los productores?",
+      "options": [
+       "Las plantas",
+       "Los herbívoros",
+       "Los carnívoros"
+      ],
+      "answer": "Las plantas",
+      "hint": "Son seres vivos que fabrican su alimento con luz.",
+      "why": "Las plantas producen alimento mediante la fotosíntesis. Son la base de muchas cadenas alimentarias.",
+      "key": "9-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Which of these animals is a mammal?",
+      "options": [
+       "A shark",
+       "A dolphin",
+       "A crocodile"
+      ],
+      "answer": "A dolphin",
+      "hint": "It lives in the sea but breathes air and feeds its young with milk.",
+      "why": "Dolphins are mammals: they breathe air, are warm-blooded and feed their babies with milk.",
+      "key": "9-4"
+     }
+    ]
+   }
+  ],
+  "topic": "repaso",
+  "end": "Elige la pregunta que más te costó y explica qué pista te ayudó."
+ },
+ {
+  "id": "periodico",
+  "title": "El Periódico de Gabri",
+  "source": "lengua-redaccion-gabri.html",
+  "tags": [
+   "lengua"
+  ],
+  "rounds": [
+   {
+    "name": "La redacción",
+    "lesson": "Un adverbio puede indicar cuándo, dónde, cómo o cuánto. Una conjunción une palabras o ideas. El sujeto concuerda con el verbo.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "En la frase «Llegamos tarde», ¿qué clase de palabra es tarde?",
+      "options": [
+       "Un adverbio",
+       "Un sustantivo",
+       "Un verbo"
+      ],
+      "answer": "Un adverbio",
+      "hint": "¿Cuándo llegamos?",
+      "why": "El adverbio acompaña al verbo y dice cómo, cuándo, cuánto o dónde pasa algo. \"Tarde\" nos dice CUÁNDO llegamos.",
+      "key": "0-0"
+     },
+     {
+      "kind": "match",
+      "prompt": "Relaciona cada adverbio con su tipo",
+      "pairs": [
+       [
+        "ayer",
+        "De tiempo"
+       ],
+       [
+        "aquí",
+        "De lugar"
+       ],
+       [
+        "rápidamente",
+        "De modo"
+       ],
+       [
+        "mucho",
+        "De cantidad"
+       ]
+      ],
+      "hint": "Prueba las preguntas cuándo, dónde, cómo y cuánto.",
+      "why": "Tiempo: hoy, ayer, mañana. Lugar: aquí, allí, lejos. Modo: bien, mal, rápidamente. Cantidad: mucho, poco, muy.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "La palabra «pero» es una conjunción, porque sirve para unir ideas.",
+      "options": [
+       "Verdadero",
+       "Falso"
+      ],
+      "answer": "Verdadero",
+      "hint": "Une dos ideas que se oponen.",
+      "why": "Las conjunciones (y, o, pero, porque) son palabras cortas que unen palabras u oraciones.",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál de estas palabras es una conjunción?",
+      "options": [
+       "corre",
+       "porque",
+       "azul"
+      ],
+      "answer": "porque",
+      "hint": "Busca la que une dos ideas dando una razón.",
+      "why": "\"Porque\" une dos ideas: «Aplaudimos PORQUE la obra fue divertida». Otras conjunciones: y, o, pero.",
+      "key": "0-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En «Preta corre rápido», ¿cuál es el sujeto?",
+      "options": [
+       "Preta",
+       "corre rápido",
+       "rápido"
+      ],
+      "answer": "Preta",
+      "hint": "¿Quién corre?",
+      "why": "Preta es quien corre. Ese nombre es el sujeto de la oración.",
+      "key": "0-4"
+     }
+    ]
+   },
+   {
+    "name": "Sonidos y letras",
+    "lesson": "El predicado dice algo del sujeto. Una onomatopeya imita un sonido. Prueba a decir «tic tac». Los diminutivos terminados en -illo llevan ll.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "En «Gabri y Dudu graban un corto», ¿cuál es el predicado?",
+      "options": [
+       "Gabri y Dudu",
+       "graban un corto",
+       "un corto"
+      ],
+      "answer": "graban un corto",
+      "hint": "¿Qué hacen Gabri y Dudu?",
+      "why": "«Graban un corto» es lo que se dice de Gabri y Dudu. Incluye el verbo «graban».",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En tu viñeta, Preta ladra. ¿Qué onomatopeya usarías?",
+      "options": [
+       "¡Guau!",
+       "mesa",
+       "correr"
+      ],
+      "answer": "¡Guau!",
+      "hint": "Imagina el ladrido de un perro.",
+      "why": "Las onomatopeyas imitan sonidos o ruidos: ¡guau!, ¡miau!, ¡pum!, ¡tic-tac!",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo se escribe el diminutivo de «chico»?",
+      "options": [
+       "chiquiyo",
+       "chiquillo",
+       "chikillo"
+      ],
+      "answer": "chiquillo",
+      "hint": "Recuerda cómo acaba «castillo».",
+      "why": "Las palabras terminadas en -illo / -illa se escriben con LL: chiquillo, martillo, mesilla, rodilla.",
+      "key": "1-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": [
+       "rei",
+       "rrey",
+       "rey"
+      ],
+      "answer": "rey",
+      "hint": "Piensa en el singular de reyes.",
+      "why": "Las palabras que terminan en sonido «y» se escriben con Y: rey, hoy, voy, soy.",
+      "key": "1-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "La palabra «taxi» lleva la letra X. La X suena como…",
+      "options": [
+       "«ks»",
+       "«s»",
+       "«ch»"
+      ],
+      "answer": "«ks»",
+      "hint": "Pronuncia «taxi» despacio.",
+      "why": "La X suena como /ks/: ta-k-si, e-k-s-amen (examen). También está en xilófono.",
+      "key": "1-4"
+     }
+    ]
+   },
+   {
+    "name": "Periodistas en acción",
+    "lesson": "De «luz» sale «luces». La h de «hora» es muda. Una noticia cuenta un hecho y responde a preguntas como quién, dónde y cuándo.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el plural de «lápiz»?",
+      "options": [
+       "lápizes",
+       "lápices",
+       "lapís"
+      ],
+      "answer": "lápices",
+      "hint": "Recuerda el cambio en pez y peces.",
+      "why": "Las palabras terminadas en -z hacen el plural cambiando la z por -ces: lápiz→lápices, pez→peces.",
+      "key": "2-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el plural de «ciudad»?",
+      "options": [
+       "ciudades",
+       "ciudads",
+       "ciudaes"
+      ],
+      "answer": "ciudades",
+      "hint": "Termina en consonante. Piensa en pared y paredes.",
+      "why": "Las palabras terminadas en -d hacen el plural añadiendo -es: ciudad→ciudades, amistad→amistades.",
+      "key": "2-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En la palabra «hora», la h se escribe pero no suena.",
+      "options": [
+       "Verdadero",
+       "Falso"
+      ],
+      "answer": "Verdadero",
+      "hint": "Di en voz alta «hora».",
+      "why": "La H es muda: hola, huevo, ahora, cohete. Aun así hay que escribirla.",
+      "key": "2-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué es una noticia?",
+      "options": [
+       "Un texto que informa de hechos reales y recientes",
+       "Un cuento inventado con dragones",
+       "Un poema con rimas"
+      ],
+      "answer": "Un texto que informa de hechos reales y recientes",
+      "hint": "Busca un hecho reciente que pueda comprobarse.",
+      "why": "La noticia es un texto periodístico que informa de hechos ocurridos, poniendo primero lo más importante.",
+      "key": "2-3"
+     },
+     {
+      "kind": "match",
+      "prompt": "Relaciona cada pregunta de la noticia con lo que averigua",
+      "pairs": [
+       [
+        "¿Quién?",
+        "El protagonista"
+       ],
+       [
+        "¿Dónde?",
+        "El lugar"
+       ],
+       [
+        "¿Cuándo?",
+        "El tiempo"
+       ],
+       [
+        "¿Por qué?",
+        "La causa"
+       ]
+      ],
+      "hint": "Empieza por la pregunta sobre el lugar.",
+      "why": "Una buena noticia responde a: ¿quién?, ¿qué?, ¿dónde?, ¿cuándo?, ¿por qué? y ¿cómo?",
+      "key": "2-4"
+     }
+    ]
+   },
+   {
+    "name": "En portada",
+    "lesson": "El titular anuncia el tema. La entradilla cuenta lo esencial. Una entrevista recoge preguntas y respuestas. En un artículo de opinión el autor da su punto de vista.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "En una noticia, ¿cómo se llama el título breve e impactante?",
+      "options": [
+       "El titular",
+       "La entradilla",
+       "El cuerpo"
+      ],
+      "answer": "El titular",
+      "hint": "Es la frase grande que encabeza la noticia.",
+      "why": "El titular es la información principal, breve e impactante, que llama la atención del lector.",
+      "key": "3-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo se llama el primer párrafo de la noticia, con la información esencial?",
+      "options": [
+       "La entradilla",
+       "El titular",
+       "El pie de foto"
+      ],
+      "answer": "La entradilla",
+      "hint": "Busca la palabra que se parece a «entrada».",
+      "why": "La entradilla (o entrada/lead) es el párrafo con lo esencial. Después va el cuerpo de la noticia.",
+      "key": "3-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En una noticia el periodista NO debe escribir su opinión: debe ser objetiva.",
+      "options": [
+       "Verdadero",
+       "Falso"
+      ],
+      "answer": "Verdadero",
+      "hint": "Separa lo ocurrido de lo que piensa el periodista.",
+      "why": "La noticia es objetiva y veraz. La opinión va en el ARTÍCULO DE OPINIÓN, no en la noticia.",
+      "key": "3-2"
+     },
+     {
+      "kind": "match",
+      "prompt": "Relaciona cada texto periodístico con lo que hace",
+      "pairs": [
+       [
+        "Noticia",
+        "Informa de un hecho reciente"
+       ],
+       [
+        "Reportaje",
+        "Explica un tema con detalle"
+       ],
+       [
+        "Entrevista",
+        "Preguntas y respuestas"
+       ],
+       [
+        "Artículo de opinión",
+        "Una persona da su opinión"
+       ]
+      ],
+      "hint": "Identifica primero el formato con preguntas y respuestas.",
+      "why": "La noticia informa, el reportaje explica con más detalle, la entrevista es preguntas y respuestas, y el artículo de opinión expresa lo que piensa el autor.",
+      "key": "3-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En una entrevista, ¿cómo se llama la persona que hace las preguntas?",
+      "options": [
+       "El entrevistador",
+       "El entrevistado",
+       "El lector"
+      ],
+      "answer": "El entrevistador",
+      "hint": "Distingue quién pregunta de quién responde.",
+      "why": "El entrevistador hace las preguntas. El entrevistado las responde. Se puede ver en TV, radio o prensa.",
+      "key": "3-4"
+     }
+    ]
+   }
+  ],
+  "topic": "lengua",
+  "end": "Escribe el titular y la primera frase de una noticia sobre el estreno de tu corto. Cuenta quién, qué, dónde y cuándo."
+ },
+ {
+  "id": "mundial",
+  "title": "Camino al Mundial 2026",
+  "source": "ccss-mundial-gabri.html",
+  "tags": [
+   "sociales"
+  ],
+  "rounds": [
+   {
+    "name": "La fase de grupos",
+    "lesson": "España tiene una monarquía parlamentaria. Los ciudadanos eligen representantes. El ayuntamiento gobierna el municipio. Hay 17 comunidades autónomas.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "España es un estado democrático. ¿Qué significa eso?",
+      "options": [
+       "Que manda solo una persona",
+       "Que los ciudadanos eligen a sus representantes votando",
+       "Que no hay leyes"
+      ],
+      "answer": "Que los ciudadanos eligen a sus representantes votando",
+      "hint": "Piensa en lo que hacemos cuando votamos.",
+      "why": "En una democracia representativa, la ciudadanía elige representantes mediante elecciones.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué forma de gobierno tiene España?",
+      "options": [
+       "Una república",
+       "Una monarquía parlamentaria",
+       "Una dictadura"
+      ],
+      "answer": "Una monarquía parlamentaria",
+      "hint": "Hay un rey y un parlamento.",
+      "why": "El rey es el jefe del Estado, pero las leyes las hace el Parlamento. Por eso es monarquía PARLAMENTARIA.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué institución representa a los vecinos de un municipio?",
+      "options": [
+       "El ayuntamiento",
+       "La embajada",
+       "La biblioteca"
+      ],
+      "answer": "El ayuntamiento",
+      "hint": "Piensa dónde trabajan el alcalde y los concejales.",
+      "why": "El ayuntamiento se ocupa de asuntos del municipio, como el cuidado de sus calles.",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué se usa para votar en secreto en unas elecciones en papel?",
+      "options": [
+       "Una papeleta",
+       "Una pancarta",
+       "Una foto"
+      ],
+      "answer": "Una papeleta",
+      "hint": "Se introduce en una urna.",
+      "why": "La papeleta expresa la elección del votante sin que tenga que decirla en voz alta.",
+      "key": "0-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿En cuántas comunidades autónomas se divide España?",
+      "options": [
+       "15",
+       "17",
+       "19"
+      ],
+      "answer": "17",
+      "hint": "Cuenta las comunidades sin las dos ciudades autónomas.",
+      "why": "17 comunidades autónomas, más 2 ciudades autónomas. ¡Madrid es una de las comunidades!",
+      "key": "0-4"
+     }
+    ]
+   },
+   {
+    "name": "Octavos de final",
+    "lesson": "Las comunidades se dividen en provincias y estas en municipios. Ceuta y Melilla son ciudades autónomas. Localiza Portugal al oeste y Francia al norte de la península.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Cuáles son las dos ciudades autónomas de España?",
+      "options": [
+       "Ceuta y Melilla",
+       "Baleares y Canarias",
+       "Madrid y Barcelona"
+      ],
+      "answer": "Ceuta y Melilla",
+      "hint": "Ambas están en la costa norte de África.",
+      "why": "Ceuta y Melilla están en el norte de África, pero forman parte de España.",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "El territorio va de mayor a menor así: comunidad autónoma → ? → municipio. ¿Qué falta en el medio?",
+      "options": [
+       "Provincia",
+       "Continente",
+       "Barrio"
+      ],
+      "answer": "Provincia",
+      "hint": "Madrid es a la vez comunidad y una de estas divisiones.",
+      "why": "Las comunidades se dividen en PROVINCIAS, y las provincias en municipios. El municipio lo gobierna el ayuntamiento.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo se llama el documento con las normas de cada comunidad autónoma?",
+      "options": [
+       "El padrón",
+       "El Estatuto de Autonomía",
+       "El censo"
+      ],
+      "answer": "El Estatuto de Autonomía",
+      "hint": "Busca una palabra parecida a estatal y otra a autónoma.",
+      "why": "El Estatuto de Autonomía recoge las normas, la capital y la organización de cada comunidad.",
+      "key": "1-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿En qué continente está la península ibérica?",
+      "options": [
+       "África",
+       "Europa",
+       "América"
+      ],
+      "answer": "Europa",
+      "hint": "Localiza la península ibérica.",
+      "why": "España está en el suroeste de Europa, en la península Ibérica, que comparte con Portugal.",
+      "key": "1-3"
+     },
+     {
+      "kind": "match",
+      "prompt": "Relaciona cada límite de España con lo que hay",
+      "pairs": [
+       [
+        "Al NORTE",
+        "Francia y Andorra"
+       ],
+       [
+        "Al OESTE",
+        "Portugal"
+       ],
+       [
+        "Al ESTE",
+        "Mar Mediterráneo"
+       ],
+       [
+        "Al SUR",
+        "Marruecos"
+       ]
+      ],
+      "hint": "Empieza por Portugal, a la izquierda del mapa.",
+      "why": "Al norte: mar Cantábrico, Francia y Andorra. Al oeste: Portugal y el océano Atlántico. Al este: mar Mediterráneo. Al sur: Marruecos.",
+      "key": "1-4"
+     }
+    ]
+   },
+   {
+    "name": "Cuartos de final",
+    "lesson": "La población cambia con nacimientos, muertes y migraciones. El padrón es un registro municipal. El sector primario obtiene recursos, el secundario los transforma y el terciario presta servicios.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué es la población de un lugar?",
+      "options": [
+       "El conjunto de personas que viven allí",
+       "El número de casas que hay",
+       "Los animales del lugar"
+      ],
+      "answer": "El conjunto de personas que viven allí",
+      "hint": "Incluye a quienes viven allí, tengan la edad que tengan.",
+      "why": "La población es el conjunto de personas que viven en un sitio: un pueblo, una ciudad, una provincia o un país.",
+      "key": "2-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Si nadie llega ni se va, ¿cuándo aumenta la población?",
+      "options": [
+       "Cuando muchas personas se marchan",
+       "Cuando nacen más personas de las que mueren",
+       "Cuando hace mucho calor"
+      ],
+      "answer": "Cuando nacen más personas de las que mueren",
+      "hint": "Compara nacimientos y defunciones sin contar mudanzas.",
+      "why": "Si hay más nacimientos que defunciones, el crecimiento natural es positivo.",
+      "key": "2-1"
+     },
+     {
+      "kind": "match",
+      "prompt": "Relaciona cada palabra con su significado",
+      "pairs": [
+       [
+        "Padrón",
+        "Lista de los vecinos de un municipio"
+       ],
+       [
+        "Censo",
+        "Recuento estadístico de la población"
+       ],
+       [
+        "Natalidad",
+        "Niños que nacen en un año"
+       ],
+       [
+        "Mortalidad",
+        "Personas que mueren en un año"
+       ]
+      ],
+      "hint": "Piensa en nacer, morir y empadronarse.",
+      "why": "El padrón registra a los vecinos de un municipio. El censo da información estadística sobre la población.",
+      "key": "2-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Quién forma parte de la población activa?",
+      "options": [
+       "Quienes trabajan o buscan empleo y pueden trabajar",
+       "Solo los estudiantes",
+       "Todas las personas mayores de 15 años"
+      ],
+      "answer": "Quienes trabajan o buscan empleo y pueden trabajar",
+      "hint": "Piensa en alguien que trabaja y en quien busca empleo.",
+      "why": "La edad por sí sola no indica si una persona trabaja o busca empleo.",
+      "key": "2-3"
+     },
+     {
+      "kind": "match",
+      "prompt": "Relaciona cada sector económico con un trabajo de ejemplo",
+      "pairs": [
+       [
+        "Sector primario",
+        "Agricultor o pescador"
+       ],
+       [
+        "Sector secundario",
+        "Trabajar en una fábrica"
+       ],
+       [
+        "Sector terciario",
+        "Médico o profesor"
+       ]
+      ],
+      "hint": "Distingue obtener, transformar y ofrecer servicios.",
+      "why": "Primario: saca productos de la naturaleza. Secundario: transforma materias primas (industria). Terciario: ofrece servicios.",
+      "key": "2-4"
+     }
+    ]
+   },
+   {
+    "name": "La gran final",
+    "lesson": "Urbano se refiere a la ciudad. El 15 de mayo se celebra San Isidro en Madrid. El chotis es un baile y el cocido es un plato tradicional. En Dubái se alza el Burj Khalifa.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "La población urbana es la que vive en los pueblos.",
+      "options": [
+       "Verdadero",
+       "Falso"
+      ],
+      "answer": "Falso",
+      "hint": "Urbano se relaciona con ciudad.",
+      "why": "¡Ojo! La población URBANA vive en las ciudades. La que vive en los pueblos es la población RURAL.",
+      "key": "3-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el baile tradicional de Madrid que se baila en San Isidro?",
+      "options": [
+       "La sardana",
+       "El chotis",
+       "La jota"
+      ],
+      "answer": "El chotis",
+      "hint": "Piensa en los chulapos.",
+      "why": "El chotis se baila con el traje de chulapo y chulapa, muy típico de las fiestas de Madrid.",
+      "key": "3-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué día se celebra la fiesta de San Isidro, el patrón de Madrid?",
+      "options": [
+       "El 15 de mayo",
+       "El 25 de diciembre",
+       "El 12 de octubre"
+      ],
+      "answer": "El 15 de mayo",
+      "hint": "Es a mediados de mayo.",
+      "why": "San Isidro se celebra el 15 de mayo. Es típico comer rosquillas y bailar el chotis en la Pradera.",
+      "key": "3-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "El cocido madrileño es un plato típico de la Comunidad de Madrid.",
+      "options": [
+       "Verdadero",
+       "Falso"
+      ],
+      "answer": "Verdadero",
+      "hint": "Piensa en su ingrediente principal, los garbanzos.",
+      "why": "El cocido madrileño, los callos y las rosquillas del santo son platos típicos de Madrid.",
+      "key": "3-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Uno de los rascacielos más altos del mundo es el…",
+      "options": [
+       "Burj Khalifa (Emiratos Árabes)",
+       "Torre Picasso (Madrid)",
+       "Edificio Telefónica"
+      ],
+      "answer": "Burj Khalifa (Emiratos Árabes)",
+      "hint": "Está en Dubái.",
+      "why": "El Burj Khalifa tiene más de 150 plantas y mide más de medio kilómetro. En Madrid destacan la Torre Picasso y las Cuatro Torres.",
+      "key": "3-4"
+     }
+    ]
+   }
+  ],
+  "topic": "sociales",
+  "end": "Imagina un viaje de tu selección. Describe una ciudad y una de sus tradiciones."
+ },
+ {
+  "id": "estrellas",
+  "title": "Proyecto Salvación",
+  "source": "proyecto-salvacion-gabri.html",
+  "tags": [
+   "naturales",
+   "mates"
+  ],
+  "rounds": [
+   {
+    "name": "La estrella perdida",
+    "lesson": "Primero observa y comprueba tus instrumentos. Las estrellas emiten su propia luz. Los planetas y las lunas reflejan luz. Un año luz es la distancia que recorre la luz en un año.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "Se apaga una estrella en el visor. ¿Qué harías primero?",
+      "options": [
+       "Inventar una explicación",
+       "Anotar lo que ves y comprobar el visor",
+       "Anunciar que ha desaparecido"
+      ],
+      "answer": "Anotar lo que ves y comprobar el visor",
+      "hint": "Separa lo que puedes observar de lo que supones.",
+      "why": "Anotar lo que ves y descartar un fallo del visor ayuda a investigar antes de sacar conclusiones.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué es el Sol?",
+      "options": [
+       "Un planeta",
+       "Un satélite",
+       "Una estrella"
+      ],
+      "answer": "Una estrella",
+      "hint": "Produce su propia luz.",
+      "why": "El Sol es una estrella. La Tierra y los demás planetas giran a su alrededor.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Por qué vemos la Luna cuando está iluminada?",
+      "options": [
+       "Refleja la luz del Sol",
+       "Fabrica su propia luz",
+       "Es una estrella pequeña"
+      ],
+      "answer": "Refleja la luz del Sol",
+      "hint": "Piensa en una pelota iluminada por una linterna.",
+      "why": "La luz del Sol rebota en la superficie de la Luna y llega a nuestros ojos.",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Un año luz mide…",
+      "options": [
+       "Tiempo",
+       "Distancia",
+       "Temperatura"
+      ],
+      "answer": "Distancia",
+      "hint": "Es el camino que recorre la luz durante un año.",
+      "why": "Un año luz es una unidad de distancia. La luz de una estrella a cuatro años luz tarda cuatro años en llegar.",
+      "key": "0-3"
+     }
+    ]
+   },
+   {
+    "name": "Vuelta a la base",
+    "lesson": "La gravedad mantiene los planetas en órbita. La Tierra rota sobre su eje en unas 24 horas. Para observar astros usamos un telescopio. Para medir tiempo usamos un reloj.",
+    "qs": [
+     {
+      "kind": "number",
+      "prompt": "La luz de un astro tarda 12 años en llegar a la nave. ¿A cuántos años luz está?",
+      "answer": "12",
+      "hint": "En un año recorre un año luz.",
+      "why": "Doce años de viaje de la luz equivalen a doce años luz de distancia.",
+      "key": "1-0",
+      "unit": "años luz"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué mantiene a la Tierra en órbita alrededor del Sol?",
+      "options": [
+       "El viento",
+       "La gravedad",
+       "La luz de la Luna"
+      ],
+      "answer": "La gravedad",
+      "hint": "Es la misma atracción que hace que una pelota caiga al suelo.",
+      "why": "La gravedad del Sol curva el movimiento de la Tierra. Así se mantiene en órbita.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué explica la sucesión del día y la noche?",
+      "options": [
+       "La Tierra gira sobre su eje",
+       "Las nubes tapan el Sol",
+       "El Sol se apaga cada noche"
+      ],
+      "answer": "La Tierra gira sobre su eje",
+      "hint": "Imagina una pelota que gira frente a una lámpara.",
+      "why": "Al girar, una zona de la Tierra pasa de la luz a la sombra. Una vuelta tarda unas 24 horas.",
+      "key": "1-2"
+     },
+     {
+      "kind": "match",
+      "prompt": "Prepara el equipo de la nave.",
+      "pairs": [
+       [
+        "Telescopio",
+        "Observar astros lejanos"
+       ],
+       [
+        "Termómetro",
+        "Medir temperatura"
+       ],
+       [
+        "Cronómetro",
+        "Medir la duración de un viaje"
+       ]
+      ],
+      "hint": "Busca qué magnitud mide cada aparato.",
+      "why": "El telescopio recoge luz. El termómetro indica temperatura y el cronómetro mide intervalos de tiempo.",
+      "key": "1-3"
+     }
+    ]
+   }
+  ],
+  "topic": "astronomía",
+  "end": "Explícale a tu tripulación por qué brilla la Luna."
+ },
+ {
+  "id": "luna",
+  "title": "Misión espacial: destino Luna",
+  "source": "mision_espacial_luna_final.html",
+  "tags": [
+   "mates",
+   "sociales"
+  ],
+  "rounds": [
+   {
+    "name": "Preparar el cohete",
+    "lesson": "Si te preguntan cuánto falta, resta lo que ya tienes del total. Para sumar grupos iguales, multiplica. Para restar minutos, recuerda que una hora se puede cambiar por 60 minutos.",
+    "qs": [
+     {
+      "kind": "number",
+      "prompt": "El cohete necesita 45 litros de combustible. Ya tiene 28 litros. ¿Cuántos litros faltan?",
+      "answer": "17",
+      "hint": "Resta al total lo que ya hay.",
+      "why": "45 − 28 = 17. Comprueba que 28 + 17 da 45 litros.",
+      "key": "0-0",
+      "unit": "litros"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Si cada astronauta necesita 3 trajes espaciales y hay 4 astronautas, ¿cuántos trajes se necesitan?",
+      "options": [
+       "10 trajes",
+       "12 trajes",
+       "15 trajes",
+       "16 trajes"
+      ],
+      "answer": "12 trajes",
+      "hint": "Haz cuatro grupos de tres.",
+      "why": "4 × 3 = 12 trajes.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "El cohete pesa 1.500 kg y la cápsula pesa 850 kg. ¿Cuánto pesan juntos?",
+      "options": [
+       "2.250 kg",
+       "2.350 kg",
+       "2.450 kg",
+       "2.550 kg"
+      ],
+      "answer": "2.350 kg",
+      "hint": "Junta 1.500 y 800. Suma luego 50.",
+      "why": "1.500 + 800 + 50 = 2.350 kg.",
+      "key": "0-2"
+     },
+     {
+      "kind": "number",
+      "prompt": "Completa: 6 × 8 = __",
+      "answer": "48",
+      "hint": "Suma un grupo de ocho a 5 × 8.",
+      "why": "40 + 8 = 48. Es lo mismo que 6 × 8.",
+      "key": "0-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Si el despegue es a las 14:30 y faltan 2 horas y 45 minutos, ¿qué hora es ahora?",
+      "options": [
+       "11:30",
+       "11:45",
+       "12:15",
+       "12:45"
+      ],
+      "answer": "11:45",
+      "hint": "Resta dos horas y luego 45 minutos.",
+      "why": "De 14:30 a 12:30 hay dos horas. Resta otros 45 minutos y llegas a las 11:45.",
+      "key": "0-4"
+     }
+    ]
+   },
+   {
+    "name": "En el espacio",
+    "lesson": "Dividir deshace una multiplicación. Si 7 × 4 = 28, entonces 28 ÷ 4 = 7. A velocidad constante, multiplica la velocidad por las horas de viaje.",
+    "qs": [
+     {
+      "kind": "number",
+      "prompt": "¿Cuánto es 72 ÷ 9?",
+      "answer": "8",
+      "hint": "Busca el número que multiplicado por 9 da 72.",
+      "why": "9 × 8 = 72. Por eso 72 ÷ 9 = 8.",
+      "key": "1-0"
+     },
+     {
+      "kind": "match",
+      "prompt": "Conecta cada multiplicación con su resultado",
+      "pairs": [
+       [
+        "5 × 7",
+        "35"
+       ],
+       [
+        "8 × 6",
+        "48"
+       ],
+       [
+        "9 × 4",
+        "36"
+       ]
+      ],
+      "hint": "Descompón nueve veces cuatro como diez veces cuatro menos cuatro.",
+      "why": "5 × 7 = 35, 8 × 6 = 48 y 9 × 4 = 36.",
+      "key": "1-1"
+     },
+     {
+      "kind": "number",
+      "prompt": "El cohete viaja a 450 km/h. ¿Cuántos kilómetros recorre en 3 horas?",
+      "answer": "1350",
+      "hint": "Multiplica la distancia de una hora por tres.",
+      "why": "En tres horas recorre 450 × 3 = 1.350 km.",
+      "key": "1-2",
+      "unit": "km"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es el doble de 125?",
+      "options": [
+       "225",
+       "235",
+       "245",
+       "250"
+      ],
+      "answer": "250",
+      "hint": "Suma 125 dos veces.",
+      "why": "125 + 125 = 250.",
+      "key": "1-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Tres astronautas tardan 6 días en preparar la nave. Si se reparten el trabajo por igual y al mismo ritmo, ¿cuántos días tardarán seis?",
+      "options": [
+       "2 días",
+       "3 días",
+       "4 días",
+       "12 días"
+      ],
+      "answer": "3 días",
+      "hint": "Con el doble de personas se necesita la mitad del tiempo.",
+      "why": "El trabajo suma 3 × 6 = 18 jornadas. Al repartirlas entre seis personas, tocan tres días.",
+      "key": "1-4"
+     }
+    ]
+   },
+   {
+    "name": "Mensajes en números romanos",
+    "lesson": "I vale 1, V vale 5, X vale 10, L vale 50 y C vale 100. Las letras iguales se suman. X antes de L o de C resta diez.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo se escribe 15 en números romanos?",
+      "options": [
+       "XIV",
+       "XV",
+       "XVI",
+       "XVII"
+      ],
+      "answer": "XV",
+      "hint": "Suma una decena y cinco unidades.",
+      "why": "X vale 10 y V vale 5. Juntas suman 15.",
+      "key": "2-0"
+     },
+     {
+      "kind": "match",
+      "prompt": "Conecta cada número romano con su valor",
+      "pairs": [
+       [
+        "XXX",
+        "30"
+       ],
+       [
+        "L",
+        "50"
+       ],
+       [
+        "C",
+        "100"
+       ]
+      ],
+      "hint": "X vale 10. C es el doble de L.",
+      "why": "Tres X suman 30. L vale 50 y C vale 100.",
+      "key": "2-1"
+     },
+     {
+      "kind": "number",
+      "prompt": "¿Qué número representa XL?",
+      "answer": "40",
+      "hint": "Una X antes de L resta diez.",
+      "why": "XL representa 50 − 10 = 40.",
+      "key": "2-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo se escribe 90 en números romanos?",
+      "options": [
+       "LXXXX",
+       "XC",
+       "LXXX",
+       "IC"
+      ],
+      "answer": "XC",
+      "hint": "Es diez menos que cien.",
+      "why": "XC representa 100 − 10 = 90.",
+      "key": "2-3"
+     }
+    ]
+   },
+   {
+    "name": "El código de la nave",
+    "lesson": "IV equivale a 4 e IX a 9. XL equivale a 40. C antes de D resta 100 a 500. Divide cada mensaje en centenas, decenas y unidades.",
+    "qs": [
+     {
+      "kind": "number",
+      "prompt": "¿Cuál es el valor de XXVII?",
+      "answer": "27",
+      "hint": "Suma dos decenas, cinco y dos.",
+      "why": "XXVII suma 10 + 10 + 5 + 1 + 1 = 27.",
+      "key": "3-0"
+     },
+     {
+      "kind": "match",
+      "prompt": "Conecta estos números romanos con sus valores",
+      "pairs": [
+       [
+        "XIX",
+        "19"
+       ],
+       [
+        "XXIV",
+        "24"
+       ],
+       [
+        "XXXV",
+        "35"
+       ]
+      ],
+      "hint": "Busca los bloques IV e IX.",
+      "why": "XIX vale 19, XXIV vale 24 y XXXV vale 35.",
+      "key": "3-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo se escribe 49 en números romanos?",
+      "options": [
+       "XLIV",
+       "XLIX",
+       "IL",
+       "XXXXIX"
+      ],
+      "answer": "XLIX",
+      "hint": "Combina cuarenta y nueve unidades.",
+      "why": "XL representa 40 e IX representa 9. Por eso 49 se escribe XLIX.",
+      "key": "3-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué número representa CD?",
+      "options": [
+       "100",
+       "400",
+       "500",
+       "600"
+      ],
+      "answer": "400",
+      "hint": "C resta cien a quinientos.",
+      "why": "CD representa 500 − 100 = 400.",
+      "key": "3-3"
+     }
+    ]
+   },
+   {
+    "name": "En órbita",
+    "lesson": "1 km equivale a 1.000 metros. Para hallar el tiempo total, multiplica las vueltas por su duración. Un cuarto de cien es 25 y la mitad es 50.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "La órbita está a 408 km de altura. ¿Cuántos metros son?",
+      "options": [
+       "40.800 m",
+       "408.000 m",
+       "4.080 m",
+       "4.080.000 m"
+      ],
+      "answer": "408.000 m",
+      "hint": "Cada kilómetro contiene mil metros.",
+      "why": "408 × 1.000 = 408.000 m.",
+      "key": "4-0"
+     },
+     {
+      "kind": "number",
+      "prompt": "Cada órbita dura 90 minutos. ¿Cuántos minutos duran 12 órbitas?",
+      "answer": "1080",
+      "hint": "Multiplica 90 por 12.",
+      "why": "12 × 90 = 1.080 minutos, que son 18 horas.",
+      "key": "4-1",
+      "unit": "min"
+     },
+     {
+      "kind": "number",
+      "prompt": "¿Cuánto es 144 ÷ 12?",
+      "answer": "12",
+      "hint": "Busca un número que al multiplicarlo por 12 dé 144.",
+      "why": "12 × 12 = 144. La división deshace esa multiplicación.",
+      "key": "4-2"
+     },
+     {
+      "kind": "match",
+      "prompt": "Conecta cada fracción con su porcentaje",
+      "pairs": [
+       [
+        "1/2",
+        "50%"
+       ],
+       [
+        "1/4",
+        "25%"
+       ],
+       [
+        "3/4",
+        "75%"
+       ]
+      ],
+      "hint": "Una mitad son dos cuartos.",
+      "why": "Un cuarto es el 25 %. Dos cuartos son el 50 % y tres son el 75 %.",
+      "key": "4-3"
+     }
+    ]
+   },
+   {
+    "name": "Reservas de combustible",
+    "lesson": "La mitad se calcula dividiendo entre dos. Si el consumo por minuto es constante, multiplícalo por los minutos que pasan. Un truco útil es que cuatro grupos de 25 suman 100.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Cuál es la mitad de 380?",
+      "options": [
+       "180",
+       "185",
+       "190",
+       "195"
+      ],
+      "answer": "190",
+      "hint": "Divide 400 entre dos y resta la mitad de 20.",
+      "why": "380 ÷ 2 = 190. Compruébalo sumando 190 + 190.",
+      "key": "5-0",
+      "unit": "litros"
+     },
+     {
+      "kind": "number",
+      "prompt": "El motor gasta 15 litros por minuto. ¿Cuántos litros consume en 20 minutos?",
+      "answer": "300",
+      "hint": "Calcula diez minutos y duplica.",
+      "why": "15 × 20 = 300 litros.",
+      "key": "5-1",
+      "unit": "min"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuánto es 25 × 16?",
+      "options": [
+       "380",
+       "390",
+       "400",
+       "410"
+      ],
+      "answer": "400",
+      "hint": "Piensa en cuatro grupos de 25 y repítelos cuatro veces.",
+      "why": "25 × 4 = 100 y 100 × 4 = 400.",
+      "key": "5-2"
+     }
+    ]
+   },
+   {
+    "name": "De vuelta a la Tierra",
+    "lesson": "El globo representa la curvatura terrestre. La brújula y la Estrella Polar ayudan a orientarte. La Tierra tiene aire, agua líquida y temperaturas que permiten la vida.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué modelo de la Tierra tiene una forma parecida al planeta y puedes girar con la mano?",
+      "options": [
+       "Mapa plano",
+       "Globo terráqueo",
+       "Fotografía",
+       "Dibujo"
+      ],
+      "answer": "Globo terráqueo",
+      "hint": "Busca una forma que conserve la curvatura.",
+      "why": "El globo conserva la forma casi esférica de la Tierra. Al aplanar un mapa siempre se deforma algo.",
+      "key": "6-0"
+     },
+     {
+      "kind": "match",
+      "prompt": "Conecta cada instrumento con su uso",
+      "pairs": [
+       [
+        "Astrolabio",
+        "Medir la altura de los astros"
+       ],
+       [
+        "Brújula",
+        "Mantener rumbo"
+       ],
+       [
+        "GPS",
+        "Ubicación actual"
+       ]
+      ],
+      "hint": "La brújula indica el norte.",
+      "why": "El astrolabio sirve para medir la altura de los astros. Con la brújula orientas el rumbo y con el GPS localizas tu posición.",
+      "key": "6-1"
+     },
+     {
+      "kind": "multi",
+      "prompt": "Elige tres condiciones de la Tierra que favorecen la vida.",
+      "options": [
+       "Distancia del Sol",
+       "Muchos satélites",
+       "Capa de aire",
+       "Tiene agua",
+       "Planeta más grande"
+      ],
+      "answers": [
+       "Distancia del Sol",
+       "Capa de aire",
+       "Tiene agua"
+      ],
+      "hint": "Busca temperatura adecuada, atmósfera y agua.",
+      "why": "La distancia al Sol influye en la temperatura. La atmósfera y el agua líquida son importantes para la vida que conocemos.",
+      "key": "6-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué estrella ayuda a encontrar el norte de noche desde España?",
+      "options": [
+       "El Sol",
+       "Estrella Polar",
+       "Júpiter",
+       "La Luna"
+      ],
+      "answer": "Estrella Polar",
+      "hint": "Señala aproximadamente el norte en el hemisferio norte.",
+      "why": "La Estrella Polar está cerca del polo norte celeste y ayuda a encontrar el norte.",
+      "key": "6-3"
+     },
+     {
+      "kind": "match",
+      "prompt": "Sitúa cada lugar respecto a la España peninsular.",
+      "pairs": [
+       [
+        "Norte",
+        "Francia"
+       ],
+       [
+        "Oeste",
+        "Portugal"
+       ],
+       [
+        "Este",
+        "Baleares"
+       ]
+      ],
+      "hint": "Orienta el mapa de la península con el norte arriba.",
+      "why": "Francia está al norte de la península, Portugal al oeste y las Baleares al este.",
+      "key": "6-4"
+     }
+    ]
+   }
+  ],
+  "topic": "cálculo y orientación",
+  "end": "Inventa un problema sobre la vuelta de la nave y explica cómo lo resolverías."
+ },
+ {
+  "id": "plants",
+  "title": "Plants · Study Adventure",
+  "source": "plants-study-gabriel.html",
+  "tags": [
+   "naturales",
+   "english"
+  ],
+  "rounds": [
+   {
+    "name": "Plant parts",
+    "lesson": "Roots absorb water. The stem carries it up to the leaves. Leaves use light to make food. Fruits protect seeds. Repite en español el recorrido del agua.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "Which part of the plant absorbs water and minerals from the soil?",
+      "options": [
+       "Stem",
+       "Leaves",
+       "Root",
+       "Flower"
+      ],
+      "answer": "Root",
+      "hint": "Busca la parte enterrada.",
+      "why": "The ROOT absorbs water and minerals from the soil and anchors the plant.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Which part carries water and nutrients from roots up to the leaves?",
+      "options": [
+       "Root",
+       "Stem",
+       "Fruit",
+       "Petal"
+      ],
+      "answer": "Stem",
+      "hint": "It connects the roots and leaves.",
+      "why": "The STEM works like a straw — it carries water and nutrients upward and supports the plant.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Where does photosynthesis mainly take place?",
+      "options": [
+       "In the roots",
+       "In the seeds",
+       "In the fruit",
+       "In the leaves"
+      ],
+      "answer": "In the leaves",
+      "hint": "Busca las superficies verdes que reciben más luz.",
+      "why": "The LEAVES are the main site of photosynthesis, thanks to the chlorophyll inside.",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "What part of the plant contains the seeds?",
+      "options": [
+       "Stem",
+       "Root",
+       "Fruit",
+       "Leaf"
+      ],
+      "answer": "Fruit",
+      "hint": "Think of an apple and its pips.",
+      "why": "The FRUIT contains seeds. After fertilisation, the ovary grows into the fruit.",
+      "key": "0-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Through photosynthesis, what do plants produce for themselves?",
+      "options": [
+       "Water",
+       "Soil nutrients",
+       "Their own food (glucose)",
+       "Pollen"
+      ],
+      "answer": "Their own food (glucose)",
+      "hint": "They make a type of sugar.",
+      "why": "Plants use sunlight, water and CO₂ to make GLUCOSE (food) through photosynthesis.",
+      "key": "0-4"
+     }
+    ]
+   },
+   {
+    "name": "Photosynthesis",
+    "lesson": "Chlorophyll captures sunlight. Plants use this energy, water and carbon dioxide to make sugar. They release oxygen. In flowers, pollen helps plants reproduce.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "What green substance in leaves captures sunlight for photosynthesis?",
+      "options": [
+       "Germination",
+       "Pollen",
+       "Carbon dioxide",
+       "Chlorophyll"
+      ],
+      "answer": "Chlorophyll",
+      "hint": "Its name starts with chlor-.",
+      "why": "CHLOROPHYLL is the green pigment that captures sunlight energy.",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "What gas do plants ABSORB from the air during photosynthesis?",
+      "options": [
+       "Oxygen (O₂)",
+       "Nitrogen",
+       "Carbon Dioxide (CO₂)",
+       "Helium"
+      ],
+      "answer": "Carbon Dioxide (CO₂)",
+      "hint": "We breathe it out.",
+      "why": "Plants take in CARBON DIOXIDE (CO₂) from the air and convert it into glucose.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "What gas do plants RELEASE during photosynthesis?",
+      "options": [
+       "CO₂",
+       "Nitrogen",
+       "Steam",
+       "Oxygen (O₂)"
+      ],
+      "answer": "Oxygen (O₂)",
+      "hint": "Our bodies need this gas to breathe.",
+      "why": "Plants release OXYGEN (O₂) — the gas we all need to breathe!",
+      "key": "1-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "What are the THREE things plants need for photosynthesis?",
+      "options": [
+       "Only water",
+       "Sunlight, Water and Carbon Dioxide",
+       "Oxygen, soil and heat",
+       "Pollen, leaves and fruit"
+      ],
+      "answer": "Sunlight, Water and Carbon Dioxide",
+      "hint": "Piensa en la energía del Sol, un líquido y un gas.",
+      "why": "SUNLIGHT + WATER + CO₂ = photosynthesis. All three are essential!",
+      "key": "1-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Which structures help flowering plants reproduce sexually?",
+      "options": [
+       "Only roots and water",
+       "No sunlight at all",
+       "Flowers and pollen",
+       "Underground bulbs only"
+      ],
+      "answer": "Flowers and pollen",
+      "hint": "Piensa en la misión de las abejas.",
+      "why": "Flowers contain reproductive parts. Pollen carries the male reproductive cells.",
+      "key": "1-4"
+     }
+    ]
+   },
+   {
+    "name": "Reproduction",
+    "lesson": "Pollen moves to the stigma. After fertilisation, seeds can develop and the ovary becomes a fruit. Germination means a seed starts to grow. Potatoes can also grow from tubers.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "Potatoes can grow new plants from their tubers without flowers. This is called...",
+      "options": [
+       "Sexual reproduction",
+       "Pollination",
+       "Photosynthesis",
+       "Asexual reproduction"
+      ],
+      "answer": "Asexual reproduction",
+      "hint": "Basta una parte de la planta, sin unir células sexuales.",
+      "why": "Potatoes use ASEXUAL reproduction — no flowers or pollen needed!",
+      "key": "2-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "A camomile flower produces seeds after pollination and fertilisation. This is…",
+      "options": [
+       "Asexual reproduction",
+       "Sexual reproduction",
+       "Germination only",
+       "Photosynthesis"
+      ],
+      "answer": "Sexual reproduction",
+      "hint": "El polen participa en la formación de semillas.",
+      "why": "Seeds form after male and female cells join in sexual reproduction.",
+      "key": "2-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "What is GERMINATION?",
+      "options": [
+       "When a plant makes food from sunlight",
+       "When pollen lands on a stigma",
+       "When a seed starts to sprout and grow",
+       "When petals fall off"
+      ],
+      "answer": "When a seed starts to sprout and grow",
+      "hint": "Look for the first sign of a root.",
+      "why": "GERMINATION is when a seed begins to sprout and grow into a new plant!",
+      "key": "2-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "After fertilisation, what does the ovary grow into?",
+      "options": [
+       "A leaf",
+       "A root",
+       "Another flower",
+       "A fruit"
+      ],
+      "answer": "A fruit",
+      "hint": "Piensa en lo que rodea a las semillas en una manzana.",
+      "why": "The OVARY grows into the FRUIT after fertilisation, containing the seeds inside.",
+      "key": "2-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "POLLINATION is the transfer of pollen from the stamen to the...",
+      "options": [
+       "Root",
+       "Petal",
+       "Stigma",
+       "Sepal"
+      ],
+      "answer": "Stigma",
+      "hint": "It is the sticky tip of the carpel.",
+      "why": "Pollination = pollen travels from the STAMEN (male) to the STIGMA (female).",
+      "key": "2-4"
+     }
+    ]
+   },
+   {
+    "name": "Inside a flower",
+    "lesson": "Bees and wind can carry pollen. The stamen has an anther and a filament. The carpel includes the stigma, style and ovary. Bright petals attract insects.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "Besides bees, what else helps carry pollen between flowers?",
+      "options": [
+       "Rain only",
+       "Earthworms",
+       "Wind",
+       "Roots"
+      ],
+      "answer": "Wind",
+      "hint": "It can blow light grains through the air.",
+      "why": "WIND is a powerful pollinator too — especially for grasses and many trees.",
+      "key": "3-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "The ANTHER and FILAMENT together make up the...",
+      "options": [
+       "Carpel",
+       "Stigma",
+       "Ovary",
+       "Stamen"
+      ],
+      "answer": "Stamen",
+      "hint": "Buscas el órgano masculino de la flor.",
+      "why": "STAMEN = anther (makes pollen) + filament (holds the anther up). It is the male part.",
+      "key": "3-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "The STIGMA, STYLE and OVARY together make up the...",
+      "options": [
+       "Stamen",
+       "Petals",
+       "Carpel",
+       "Sepals"
+      ],
+      "answer": "Carpel",
+      "hint": "Es el órgano femenino de la flor.",
+      "why": "CARPEL = stigma + style + ovary. It is the female reproductive part of the flower.",
+      "key": "3-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Which part of the flower attracts insects with bright colours?",
+      "options": [
+       "Sepals",
+       "Stamens",
+       "Petals",
+       "Roots"
+      ],
+      "answer": "Petals",
+      "hint": "Look at the most colourful part.",
+      "why": "PETALS are colourful to attract bees and other pollinators. They do NOT produce pollen.",
+      "key": "3-3"
+     }
+    ]
+   },
+   {
+    "name": "From bud to seed",
+    "lesson": "Green sepals protect the bud. The anther makes pollen. During fertilisation, a male cell joins an egg cell. Plants provide oxygen, shelter and food.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "Small green leaves that protect the flower BEFORE it opens are called...",
+      "options": [
+       "Petals",
+       "Stigma",
+       "Anthers",
+       "Sepals"
+      ],
+      "answer": "Sepals",
+      "hint": "They cover a bud like a green coat.",
+      "why": "SEPALS are the small green leaves protecting the flower bud before it blooms.",
+      "key": "4-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Pollen is produced in which part of the flower?",
+      "options": [
+       "Ovary",
+       "Stigma",
+       "Petal",
+       "Anther"
+      ],
+      "answer": "Anther",
+      "hint": "Look at the tip of the stamen.",
+      "why": "The ANTHER is the part of the stamen that produces pollen.",
+      "key": "4-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "What happens during fertilisation in a flower?",
+      "options": [
+       "A male cell joins an egg cell",
+       "A seed falls to the ground",
+       "A bee visits a flower"
+      ],
+      "answer": "A male cell joins an egg cell",
+      "hint": "Piensa en qué dos células se unen.",
+      "why": "A male cell from a pollen grain joins an egg cell. A seed can then develop.",
+      "key": "4-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Why are plants important for animals and humans?",
+      "options": [
+       "They only look pretty in gardens",
+       "They make it rain",
+       "They produce oxygen, provide food and shelter",
+       "They are not really important"
+      ],
+      "answer": "They produce oxygen, provide food and shelter",
+      "hint": "Choose the option that helps animals eat, breathe and find homes.",
+      "why": "Plants are ESSENTIAL: they produce the oxygen we breathe, the food we eat, and habitat for animals.",
+      "key": "4-3"
+     }
+    ]
+   }
+  ],
+  "topic": "science",
+  "end": "Explain in English how a plant gets water and makes food."
+ },
+ {
+  "id": "roma",
+  "title": "Roma y la Hispania romana",
+  "source": "roma-estudio-gabri.html",
+  "tags": [
+   "sociales"
+  ],
+  "rounds": [
+   {
+    "name": "Roma llega a Hispania",
+    "lesson": "Roma pasó de monarquía a república y después a imperio. En la guerra contra Aníbal, los romanos llegaron a la península en 218 a. C. Augusto completó la conquista. La romanización extendió el latín y las costumbres romanas.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿En qué año Roma dejó de ser gobernada por reyes y se convirtió en República?",
+      "options": [
+       "509 a.C.",
+       "476 d.C.",
+       "133 a.C.",
+       "27 a.C."
+      ],
+      "answer": "509 a.C.",
+      "hint": "Fue antes de las guerras contra Cartago.",
+      "why": "En el 509 a.C. Roma se convirtió en República. ¡Casi 500 años antes del nacimiento de Cristo!",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué general cartaginés cruzó los Alpes con su ejército para luchar contra Roma?",
+      "options": [
+       "Julio César",
+       "Octavio Augusto",
+       "Aníbal",
+       "Teodosio"
+      ],
+      "answer": "Aníbal",
+      "hint": "Su nombre empieza por A.",
+      "why": "Aníbal cruzó los Alpes. Las tropas romanas desembarcaron en Ampurias en 218 a. C. Escipión derrotó a Aníbal en Zama, en el norte de África, en 202 a. C.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Bajo qué emperador se completó la conquista romana de Hispania?",
+      "options": [
+       "Julio César",
+       "Rómulo Augústulo",
+       "Teodosio",
+       "Octavio Augusto"
+      ],
+      "answer": "Octavio Augusto",
+      "hint": "Fue el primer emperador.",
+      "why": "Octavio Augusto completó la conquista de Hispania en el siglo I a.C. ¡El primer gran emperador romano!",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué es la ROMANIZACIÓN?",
+      "options": [
+       "La construcción de acueductos",
+       "El proceso por el que los pueblos conquistados adoptaron el latín, leyes y costumbres romanas",
+       "La conquista militar de la Península Ibérica",
+       "El idioma de los romanos"
+      ],
+      "answer": "El proceso por el que los pueblos conquistados adoptaron el latín, leyes y costumbres romanas",
+      "hint": "Piensa en cómo se extendía la cultura romana.",
+      "why": "Romanización = adoptar el latín, las leyes, costumbres e instituciones romanas. ¡Así Roma transformó los pueblos conquistados!",
+      "key": "0-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué lengua extendieron los romanos por Hispania?",
+      "options": [
+       "Griego",
+       "Inglés antiguo",
+       "Latín",
+       "Cartaginés"
+      ],
+      "answer": "Latín",
+      "hint": "De esa lengua vienen el castellano y el portugués.",
+      "why": "El castellano y el portugués proceden del latín hablado.",
+      "key": "0-4"
+     }
+    ]
+   },
+   {
+    "name": "La ciudad romana",
+    "lesson": "El foro era la plaza. Los acueductos traían agua y los anfiteatros acogían espectáculos. Entre los ciudadanos libres había patricios y plebeyos. Las personas esclavizadas carecían de libertad.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo se llamaba la plaza principal de las ciudades romanas donde los ciudadanos se reunían para hablar o comerciar?",
+      "options": [
+       "Templo",
+       "Termas",
+       "Anfiteatro",
+       "Foro"
+      ],
+      "answer": "Foro",
+      "hint": "Piensa dónde conversarías y comerciarías.",
+      "why": "El FORO era el corazón de la ciudad romana. Comercio, política y vida social. ¡Hoy todavía usamos la palabra \"foro\"!",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Para qué servía el acueducto?",
+      "options": [
+       "Para celebrar juegos",
+       "Para llevar agua a la ciudad",
+       "Para guardar los dioses",
+       "Para el ejército"
+      ],
+      "answer": "Para llevar agua a la ciudad",
+      "hint": "Imagina los arcos de Segovia y el canal de arriba.",
+      "why": "El ACUEDUCTO llevaba agua a la ciudad. El de Segovia sigue en pie ¡2.000 años después! Una obra de ingeniería increíble.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué se celebraba en el anfiteatro?",
+      "options": [
+       "Ceremonias religiosas",
+       "Mercados",
+       "Baños y gimnasia",
+       "Juegos y luchas de gladiadores"
+      ],
+      "answer": "Juegos y luchas de gladiadores",
+      "hint": "Piensa en el Coliseo.",
+      "why": "En el ANFITEATRO se celebraban combates de gladiadores y juegos. El Coliseo de Roma es el más famoso.",
+      "key": "1-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Quiénes eran los patricios en la antigua Roma?",
+      "options": [
+       "Familias con antiguos privilegios",
+       "Todos los habitantes de Roma",
+       "Solo soldados"
+      ],
+      "answer": "Familias con antiguos privilegios",
+      "hint": "Eran familias con privilegios políticos.",
+      "why": "Los patricios pertenecían a familias que gozaban de privilegios políticos y religiosos.",
+      "key": "1-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Quiénes eran los plebeyos?",
+      "options": [
+       "Ciudadanos que no pertenecían a familias patricias",
+       "Únicamente esclavos",
+       "Solo emperadores"
+      ],
+      "answer": "Ciudadanos que no pertenecían a familias patricias",
+      "hint": "Muchos eran campesinos o artesanos libres.",
+      "why": "Entre los plebeyos había campesinos, comerciantes, artesanos e incluso personas muy ricas.",
+      "key": "1-4"
+     }
+    ]
+   },
+   {
+    "name": "La crisis del Imperio",
+    "lesson": "Las mujeres no podían votar. En el siglo III aumentaron las dificultades económicas, militares y políticas. Roma recaudaba impuestos. Distintos pueblos presionaron sus fronteras.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué les faltaba a las personas esclavizadas en Roma?",
+      "options": [
+       "La libertad de decidir sobre su propia vida",
+       "La capacidad de aprender oficios",
+       "La capacidad de hablar latín"
+      ],
+      "answer": "La libertad de decidir sobre su propia vida",
+      "hint": "Dependían de sus dueños.",
+      "why": "La esclavitud quitaba a las personas su libertad y las sometía a sus dueños.",
+      "key": "2-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Podían las mujeres de la antigua Roma votar en las elecciones?",
+      "options": [
+       "Sí, tenían plenos derechos",
+       "Solo las patricias",
+       "No, tenían derechos muy limitados",
+       "Solo en Hispania"
+      ],
+      "answer": "No, tenían derechos muy limitados",
+      "hint": "No podían elegir a los magistrados.",
+      "why": "Aunque algunas tuvieron influencia social y política, no tenían derecho al voto.",
+      "key": "2-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuándo empezó la gran crisis del Imperio Romano?",
+      "options": [
+       "Siglo I a.C.",
+       "Siglo III d.C.",
+       "Siglo V d.C.",
+       "Siglo I d.C."
+      ],
+      "answer": "Siglo III d.C.",
+      "hint": "Busca el siglo de los años 200 a 299.",
+      "why": "La crisis del siglo III combinó guerras, dificultades económicas e inestabilidad política.",
+      "key": "2-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué medida podían tomar los gobernantes romanos para recaudar más dinero?",
+      "options": [
+       "Redujo el ejército",
+       "Subió los impuestos a los ciudadanos",
+       "Pidió ayuda a los germánicos",
+       "Construyó más acueductos"
+      ],
+      "answer": "Subió los impuestos a los ciudadanos",
+      "hint": "El Estado necesitaba recaudar más.",
+      "why": "Aumentar los impuestos era una manera de obtener recursos para el ejército y otros gastos.",
+      "key": "2-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué pueblos atacaron las ciudades romanas cuando las fronteras quedaron desprotegidas?",
+      "options": [
+       "Los cartagineses",
+       "Los griegos",
+       "Los egipcios",
+       "Los pueblos germánicos del norte de Europa"
+      ],
+      "answer": "Los pueblos germánicos del norte de Europa",
+      "hint": "Venían del norte y el este de Europa.",
+      "why": "Los PUEBLOS GERMÁNICOS del norte de Europa aprovecharon que las fronteras estaban desprotegidas para invadir Roma.",
+      "key": "2-4"
+     }
+    ]
+   },
+   {
+    "name": "Dos imperios",
+    "lesson": "Teodosio impulsó el cristianismo como religión oficial. Sus hijos Arcadio y Honorio gobernaron Oriente y Occidente. Rómulo Augústulo fue depuesto en 476. En Oriente el Imperio duró hasta 1453.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué emperador estableció el cristianismo como religión oficial del Imperio Romano?",
+      "options": [
+       "Julio César",
+       "Octavio Augusto",
+       "Teodosio",
+       "Rómulo Augústulo"
+      ],
+      "answer": "Teodosio",
+      "hint": "Gobernó antes de Arcadio y Honorio.",
+      "why": "TEODOSIO (siglo IV) estableció el cristianismo como religión oficial. Antes, los romanos eran politeístas.",
+      "key": "3-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué dos hijos de Teodosio gobernaron las dos partes del Imperio tras su muerte?",
+      "options": [
+       "Julio y César",
+       "Aníbal y Cartago",
+       "Arcadio y Honorio",
+       "Rómulo y Remo"
+      ],
+      "answer": "Arcadio y Honorio",
+      "hint": "Una de las dos mitades quedó en manos de Honorio.",
+      "why": "ARCADIO recibió el Imperio de Oriente y HONORIO el de Occidente. ¡Un Imperio partido en dos!",
+      "key": "3-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿En qué año cayó el Imperio Romano de Occidente y terminó la Edad Antigua?",
+      "options": [
+       "509 a.C.",
+       "133 a.C.",
+       "476 d.C.",
+       "1453 d.C."
+      ],
+      "answer": "476 d.C.",
+      "hint": "Es la fecha que suele marcar el inicio de la Edad Media en Europa occidental.",
+      "why": "La caída del Imperio romano de Occidente en el año 476 marca tradicionalmente el final de la Edad Antigua en Europa occidental.",
+      "key": "3-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué joven emperador de Occidente fue depuesto en el año 476?",
+      "options": [
+       "Teodosio",
+       "Aníbal",
+       "Octavio Augusto",
+       "Rómulo Augústulo"
+      ],
+      "answer": "Rómulo Augústulo",
+      "hint": "Compartía nombre con el fundador legendario de Roma.",
+      "why": "Odoacro depuso a Rómulo Augústulo en el año 476. Esa fecha se toma como final del Imperio romano de Occidente.",
+      "key": "3-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuánto tiempo más sobrevivió el Imperio Romano de Oriente (Bizancio) después de la caída de Occidente?",
+      "options": [
+       "50 años más",
+       "100 años más",
+       "500 años más",
+       "Mil años más (hasta 1453)"
+      ],
+      "answer": "Mil años más (hasta 1453)",
+      "hint": "Compara 1453 y 476.",
+      "why": "En Oriente el Imperio duró hasta 1453. Son 977 años más, casi un milenio.",
+      "key": "3-4"
+     }
+    ]
+   }
+  ],
+  "topic": "historia",
+  "end": "Elige una huella de Roma en tu ciudad o en tu idioma. Explica por qué la has elegido."
+ },
+ {
+  "id": "espana",
+  "title": "La Tierra y los límites de España",
+  "source": "limites-espana-primaria.html",
+  "tags": [
+   "sociales"
+  ],
+  "rounds": [
+   {
+    "name": "La península y las islas",
+    "lesson": "La mayor parte de España está en la península ibérica. Al norte están Francia y Andorra. Las Baleares se encuentran en el Mediterráneo. Ceuta y Melilla están en África.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿En qué península está la mayor parte del territorio de España?",
+      "options": [
+       "Itálica",
+       "Ibérica",
+       "Balcánica"
+      ],
+      "answer": "Ibérica",
+      "hint": "España comparte esta península con Portugal.",
+      "why": "La península ibérica se encuentra al suroeste de Europa.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "España tiene una frontera con Italia al norte.",
+      "options": [
+       "Verdadero",
+       "Falso"
+      ],
+      "answer": "Falso",
+      "hint": "Piensa qué países encuentras al cruzar los Pirineos.",
+      "why": "Al norte de la España peninsular están Francia y Andorra. Italia se encuentra en otra península.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Las islas Baleares están en el Mediterráneo.",
+      "options": [
+       "Verdadero",
+       "Falso"
+      ],
+      "answer": "Verdadero",
+      "hint": "Imagina que viajas en barco desde Valencia a Mallorca.",
+      "why": "Las Baleares están al este de la península, en el mar Mediterráneo.",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "España no tiene territorios en África.",
+      "options": [
+       "Verdadero",
+       "Falso"
+      ],
+      "answer": "Falso",
+      "hint": "Recuerda dónde están Ceuta y Melilla.",
+      "why": "Es falso. Ceuta y Melilla son dos ciudades autónomas españolas en el norte de África.",
+      "key": "0-3"
+     }
+    ]
+   },
+   {
+    "name": "Usa la brújula",
+    "lesson": "Con el norte arriba, verás el oeste a la izquierda y el este a la derecha. Busca Portugal al oeste, los Pirineos al noreste, el Cantábrico al norte y las Canarias en el Atlántico.",
+    "qs": [
+     {
+      "kind": "match",
+      "prompt": "Relaciona cada dirección con su lugar.",
+      "pairs": [
+       [
+        "Norte",
+        "Mar Cantábrico"
+       ],
+       [
+        "Oeste",
+        "Portugal"
+       ],
+       [
+        "Este",
+        "Mar Mediterráneo"
+       ]
+      ],
+      "hint": "Pon Portugal a tu izquierda en un mapa con el norte arriba.",
+      "why": "El Cantábrico baña el norte de la península. Portugal queda al oeste y el Mediterráneo al este.",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué océano rodea las islas Canarias?",
+      "options": [
+       "Pacífico",
+       "Atlántico",
+       "Índico"
+      ],
+      "answer": "Atlántico",
+      "hint": "Es el mismo que separa Europa y América.",
+      "why": "Las Canarias están en el Atlántico, frente al noroeste de África.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué montañas forman una frontera natural entre España y Francia?",
+      "options": [
+       "Los Alpes",
+       "Los Andes",
+       "Los Pirineos"
+      ],
+      "answer": "Los Pirineos",
+      "hint": "Se encuentran al noreste de la península.",
+      "why": "Los Pirineos se extienden desde el mar Cantábrico hasta el Mediterráneo.",
+      "key": "1-2"
+     },
+     {
+      "kind": "text",
+      "prompt": "Escribe el país con capital en Lisboa que limita con España al oeste.",
+      "answer": "Portugal",
+      "hint": "Empieza por P.",
+      "why": "Portugal está al oeste de España y su costa da al Atlántico.",
+      "key": "1-3"
+     }
+    ]
+   }
+  ],
+  "topic": "geografía",
+  "end": "Dibuja un mapa sencillo de la península en papel. Coloca Portugal, Francia y una rosa de los vientos."
+ },
+ {
+  "id": "calculo",
+  "title": "Gabri Math Adventure",
+  "source": "gabri-math-adventure (4).html",
+  "tags": [
+   "mates"
+  ],
+  "rounds": [
+   {
+    "name": "La pradera",
+    "lesson": "Para sumar mentalmente, redondea una cantidad y compensa después. Por ejemplo, 243 + 99 equivale a sumar 100 y quitar uno.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "Montas un escenario con 234 bloques rojos y 178 negros. ¿Cuántos bloques usas?",
+      "options": [
+       "412",
+       "402",
+       "422",
+       "512"
+      ],
+      "answer": "412",
+      "hint": "Suma primero 170 y luego 8.",
+      "why": "234 + 170 + 8 = 412 bloques.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Dudu recoge 156 monedas por la mañana y 89 por la tarde. ¿Cuántas consigue?",
+      "options": [
+       "245",
+       "235",
+       "255",
+       "265"
+      ],
+      "answer": "245",
+      "hint": "Añade 90 y quita 1.",
+      "why": "156 + 90 − 1 = 245 monedas.",
+      "key": "0-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuánto es 567 + 234?",
+      "options": [
+       "801",
+       "791",
+       "811",
+       "821"
+      ],
+      "answer": "801",
+      "hint": "Suma 200, después 30 y después 4.",
+      "why": "567 + 200 + 30 + 4 = 801.",
+      "key": "0-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En el campo hay 425 mariposas. Llegan 288 más. ¿Cuántas mariposas hay ahora?",
+      "options": [
+       "713",
+       "703",
+       "723",
+       "733"
+      ],
+      "answer": "713",
+      "hint": "Suma 300 y quita 12.",
+      "why": "425 + 300 − 12 = 713 mariposas.",
+      "key": "0-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Suma estos números: 189 + 356",
+      "options": [
+       "545",
+       "535",
+       "555",
+       "565"
+      ],
+      "answer": "545",
+      "hint": "Suma 190 y resta 1.",
+      "why": "356 + 190 − 1 = 545.",
+      "key": "0-4"
+     }
+    ]
+   },
+   {
+    "name": "La caverna",
+    "lesson": "Al restar, si quitas de más, devuelve la diferencia. Por ejemplo, 250 − 98 es 250 − 100 + 2. Para contar grupos iguales, multiplica.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "En la caverna había 456 cristales, pero se rompieron 178. ¿Cuántos quedan?",
+      "options": [
+       "278",
+       "268",
+       "288",
+       "298"
+      ],
+      "answer": "278",
+      "hint": "Quita 180 y devuelve 2.",
+      "why": "456 − 180 + 2 = 278 cristales.",
+      "key": "1-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Un explorador tenía 834 monedas y gastó 267. ¿Cuántas le quedan?",
+      "options": [
+       "567",
+       "557",
+       "577",
+       "587"
+      ],
+      "answer": "567",
+      "hint": "Quita primero 200, después 60 y finalmente 7.",
+      "why": "834 − 200 − 60 − 7 = 567 monedas.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En una clase de capoeira hacéis 9 series de 7 pasos. ¿Cuántos pasos dais en total?",
+      "options": [
+       "63",
+       "62",
+       "64",
+       "65"
+      ],
+      "answer": "63",
+      "hint": "Piensa en 10 × 7 menos 7.",
+      "why": "70 − 7 = 63.",
+      "key": "1-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Dibujas 7 páginas de manga con 8 viñetas en cada una. ¿Cuántas viñetas dibujas?",
+      "options": [
+       "56",
+       "54",
+       "58",
+       "60"
+      ],
+      "answer": "56",
+      "hint": "Hay siete grupos de ocho.",
+      "why": "7 páginas × 8 viñetas por página = 56 viñetas.",
+      "key": "1-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cuánto es 642 - 285?",
+      "options": [
+       "357",
+       "347",
+       "367",
+       "377"
+      ],
+      "answer": "357",
+      "hint": "Resta 300 y devuelve 15.",
+      "why": "642 − 300 + 15 = 357.",
+      "key": "1-4"
+     }
+    ]
+   },
+   {
+    "name": "Las torres",
+    "lesson": "Dibuja los grupos si lo necesitas. Multiplica el número de grupos por lo que contiene cada uno. Después resta lo que se rompe o se regala.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "El suelo de la fortaleza tiene 8 filas de 8 bloques. ¿Cuántos bloques hay?",
+      "options": [
+       "64",
+       "62",
+       "66",
+       "68"
+      ],
+      "answer": "64",
+      "hint": "Duplica el resultado de 4 × 8.",
+      "why": "4 × 8 es 32. Su doble es 64.",
+      "key": "2-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Dudu graba 12 escenas de 5 segundos cada una. ¿Cuántos segundos dura el corto?",
+      "options": [
+       "60",
+       "55",
+       "65",
+       "70"
+      ],
+      "answer": "60",
+      "hint": "Calcula diez veces cinco y añade dos veces cinco.",
+      "why": "50 + 10 = 60.",
+      "key": "2-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Un hechicero crea 6 grupos de 9 hongos mágicos. ¿Cuántos hongos hay?",
+      "options": [
+       "54",
+       "52",
+       "56",
+       "58"
+      ],
+      "answer": "54",
+      "hint": "Haz 6 × 10 y quita 6.",
+      "why": "6 × 10 − 6 = 54 hongos.",
+      "key": "2-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "En el castillo hay 6 torres. En cada torre hay 8 ventanas. Si se rompen 12 ventanas, ¿cuántas quedan intactas?",
+      "options": [
+       "36",
+       "34",
+       "38",
+       "40"
+      ],
+      "answer": "36",
+      "hint": "Calcula primero todas las ventanas.",
+      "why": "6 × 8 = 48. Quedan 48 − 12 = 36 ventanas intactas.",
+      "key": "2-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Tu héroe de juguete lleva 5 bolsas con 12 monedas cada una. Le da 18 a su compañero. ¿Cuántas le quedan?",
+      "options": [
+       "42",
+       "40",
+       "44",
+       "46"
+      ],
+      "answer": "42",
+      "hint": "Calcula cuántas monedas hay en cinco bolsas.",
+      "why": "5 × 12 − 18 = 60 − 18 = 42 monedas.",
+      "key": "2-4"
+     }
+    ]
+   },
+   {
+    "name": "El tesoro",
+    "lesson": "I vale 1, V vale 5, X vale 10 y L vale 50. En XL se resta diez a cincuenta. En IX se resta uno a diez. Lee cada bloque antes de sumarlos.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "¿Qué número representa XXV?",
+      "options": [
+       "25",
+       "15",
+       "20",
+       "30"
+      ],
+      "answer": "25",
+      "hint": "X vale 10 y V vale 5.",
+      "why": "XXV suma 10 + 10 + 5 = 25.",
+      "key": "3-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Cómo se escribe 49 en números romanos?",
+      "options": [
+       "XLIX",
+       "IL",
+       "XXXXIX",
+       "VL"
+      ],
+      "answer": "XLIX",
+      "hint": "Separa 40 y 9. X antes de L resta diez.",
+      "why": "XL vale 40 e IX vale 9. Juntos forman XLIX.",
+      "key": "3-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "¿Qué número es LXVIII?",
+      "options": [
+       "68",
+       "58",
+       "63",
+       "73"
+      ],
+      "answer": "68",
+      "hint": "L vale 50. Añade X, V y las tres I.",
+      "why": "LXVIII suma 50 + 10 + 5 + 3 = 68.",
+      "key": "3-2"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Si 7 × 8 = 56, ¿cuánto es 56 + 34?",
+      "options": [
+       "90",
+       "88",
+       "92",
+       "94"
+      ],
+      "answer": "90",
+      "hint": "Añade 30 a 56 y luego 4.",
+      "why": "56 + 30 + 4 = 90.",
+      "key": "3-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Un dragón tiene 3 cabezas. Cada cabeza escupe 9 bolas de fuego. ¿Cuántas bolas de fuego escupe en total?",
+      "options": [
+       "27",
+       "25",
+       "29",
+       "31"
+      ],
+      "answer": "27",
+      "hint": "Son tres grupos de nueve.",
+      "why": "3 × 9 = 27 bolas de fuego.",
+      "key": "3-4"
+     }
+    ]
+   }
+  ],
+  "topic": "cálculo",
+  "end": "Explica cómo harías una de estas cuentas de otra manera."
+ },
+ {
+  "id": "verbos",
+  "title": "Irregular Verbs Lesson",
+  "source": "irregular-verbs-lesson.html",
+  "tags": [
+   "english"
+  ],
+  "rounds": [
+   {
+    "name": "Yesterday",
+    "lesson": "Para hablar de ayer usa la segunda forma. Go, went, gone. Eat, ate, eaten. See, saw, seen. Break, broke, broken. Begin, began, begun. Buy, bought, bought. Di una frase que empiece por Yesterday.",
+    "qs": [
+     {
+      "kind": "text",
+      "prompt": "Yesterday I ___ my toy sword. (break)",
+      "answer": "broke",
+      "hint": "El pasado empieza por br y rima con «spoke».",
+      "why": "Break, broke, broken. Yesterday sitúa la acción en el pasado.",
+      "key": "0-0"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Yesterday I ___ a new comic book.",
+      "options": [
+       "buy",
+       "bought",
+       "buyed"
+      ],
+      "answer": "bought",
+      "hint": "Comprar es irregular. Piensa en buy, …, bought.",
+      "why": "Buy, bought, bought. Las dos últimas formas son iguales.",
+      "key": "0-1"
+     },
+     {
+      "kind": "text",
+      "prompt": "My judo class ___ at nine yesterday. (begin)",
+      "answer": "began",
+      "hint": "Cambia la i de begin por una a.",
+      "why": "Begin, began, begun. Para ayer usamos la segunda forma.",
+      "key": "0-2"
+     },
+     {
+      "kind": "match",
+      "prompt": "Relaciona cada verbo con su pasado.",
+      "pairs": [
+       [
+        "go",
+        "went"
+       ],
+       [
+        "see",
+        "saw"
+       ],
+       [
+        "eat",
+        "ate"
+       ]
+      ],
+      "hint": "El pasado de go cambia por completo.",
+      "why": "Go cambia a went, see a saw y eat a ate.",
+      "key": "0-3"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Which sentence is correct?",
+      "options": [
+       "I goed to school yesterday.",
+       "I went to school yesterday.",
+       "I gone to school yesterday."
+      ],
+      "answer": "I went to school yesterday.",
+      "hint": "Usa el pasado simple de go.",
+      "why": "Went expresa una acción terminada en el pasado.",
+      "key": "0-4"
+     }
+    ]
+   },
+   {
+    "name": "Have and has",
+    "lesson": "Después de have o has necesitas el participio, la tercera forma. I have seen. She has eaten. He has gone. El verbo come es especial porque se repite al final. Come, came, come.",
+    "qs": [
+     {
+      "kind": "choice",
+      "prompt": "I have ___ home early. (come)",
+      "options": [
+       "came",
+       "come",
+       "coming"
+      ],
+      "answer": "come",
+      "hint": "Con have usa la tercera forma de come, came, …",
+      "why": "Come, came, come. El participio coincide con la primera forma.",
+      "key": "1-0"
+     },
+     {
+      "kind": "text",
+      "prompt": "She has ___ an apple. (eat)",
+      "answer": "eaten",
+      "hint": "Añade -en a eat.",
+      "why": "Eat, ate, eaten. Tras has necesitas el participio.",
+      "key": "1-1"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Dudu has ___ our film twice.",
+      "options": [
+       "saw",
+       "see",
+       "seen"
+      ],
+      "answer": "seen",
+      "hint": "El participio termina en n.",
+      "why": "See, saw, seen. Con has usamos seen.",
+      "key": "1-2"
+     },
+     {
+      "kind": "match",
+      "prompt": "Une cada pasado con su participio.",
+      "pairs": [
+       [
+        "went",
+        "gone"
+       ],
+       [
+        "broke",
+        "broken"
+       ],
+       [
+        "began",
+        "begun"
+       ]
+      ],
+      "hint": "Broke gana una n. En began cambia la segunda vocal.",
+      "why": "Go, went, gone. Break, broke, broken. Begin, began, begun.",
+      "key": "1-3"
+     },
+     {
+      "kind": "text",
+      "prompt": "The capoeira show has already ___. (begin)",
+      "answer": "begun",
+      "hint": "La tercera forma termina en -un.",
+      "why": "Begin, began, begun. Has already begun significa «ya ha empezado».",
+      "key": "1-4"
+     }
+    ]
+   }
+  ],
+  "topic": "inglés",
+  "end": "Cuenta en inglés algo que has hecho con Dudu. Usa el mismo verbo en dos frases, una con Yesterday y otra con I have."
+ },
+ {
+  "id": "fiesta",
+  "title": "Fiesta de cumpleaños",
+  "source": "mario-gabri-birthday.html",
+  "tags": [
+   "mates"
+  ],
+  "rounds": [
+   {
+    "name": "Fiesta de juegos",
+    "lesson": "Para repartir por igual, divide. Si comes la mitad de una tarta, todavía queda otra mitad. Para calcular la duración de una partida recuerda que una hora tiene 60 minutos.",
+    "qs": [
+     {
+      "kind": "number",
+      "prompt": "En tu cumple, Dudu reparte 30 fichas de juego en 5 bolsas iguales. ¿Cuántas fichas van en cada bolsa?",
+      "answer": "6",
+      "hint": "Busca el número que multiplicado por 5 da 30.",
+      "why": "30 ÷ 5 = 6. Cinco bolsas de seis fichas suman treinta.",
+      "key": "0-0",
+      "unit": "fichas"
+     },
+     {
+      "kind": "choice",
+      "prompt": "La tarta tiene forma de mando y está dividida en 8 partes iguales. Quedan 4. ¿Qué fracción queda?",
+      "options": [
+       "Un cuarto",
+       "La mitad",
+       "Tres cuartos"
+      ],
+      "answer": "La mitad",
+      "hint": "Compara cuatro partes con ocho.",
+      "why": "4/8 equivale a 1/2. Queda media tarta.",
+      "key": "0-1"
+     },
+     {
+      "kind": "number",
+      "prompt": "Tienes 12 globos y se pinchan 3. Cuelgas otros 7. ¿Cuántos hay ahora?",
+      "answer": "16",
+      "hint": "Primero resta los que se pincharon.",
+      "why": "12 − 3 = 9. Al sumar otros 7 obtienes 16 globos.",
+      "key": "0-2",
+      "unit": "globos"
+     },
+     {
+      "kind": "choice",
+      "prompt": "Tu corto de superhéroes empieza a las 17:45 y dura media hora. ¿Cuándo termina?",
+      "options": [
+       "18:15",
+       "17:75",
+       "18:45"
+      ],
+      "answer": "18:15",
+      "hint": "Primero avanza 15 minutos hasta las seis.",
+      "why": "En los primeros 15 minutos llegas a las 18:00. Tras otros 15, el corto acaba a las 18:15.",
+      "key": "0-3"
+     },
+     {
+      "kind": "order",
+      "prompt": "Tras el torneo de videojuegos, ordena los marcadores de menor a mayor.",
+      "items": [
+       "9 puntos",
+       "19 puntos",
+       "90 puntos",
+       "109 puntos"
+      ],
+      "hint": "Mira primero cuántas cifras tiene cada número.",
+      "why": "9 tiene una cifra, 19 y 90 tienen dos, y 109 tiene tres. Entre 19 y 90, compara las decenas.",
+      "key": "0-4"
+     }
+    ]
+   }
+  ],
+  "topic": "lógica",
+  "end": "Inventa un reto de reparto para tu próxima fiesta."
+ }
+]

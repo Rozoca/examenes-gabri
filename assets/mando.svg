@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 58" fill="none">
+<defs><linearGradient id="l" x1="20" y1="8" x2="31" y2="50" gradientUnits="userSpaceOnUse"><stop stop-color="#9f88ff"/><stop offset="1" stop-color="#5730df"/></linearGradient></defs>
+<g transform="rotate(-10,32,31)">
+<path d="M16 12Q8 13 5 26L2 41C0 56 10 60 17 53L25 44H39L47 53Q59 63 62 47L59 29Q56 11 46 12Z" fill="#3c239c"/>
+<path d="M16 10Q8 10 5 24L2 39C0 53 9 56 17 48L24 40H40L47 48Q59 59 62 44L59 24Q56 10 46 10Z" fill="url(#l)"/>
+<path d="M8 25Q10 13 17 13H40" stroke="#c6bcff" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M18 20V34M11 27H25" stroke="#4425ad" stroke-width="6" stroke-linecap="round"/>
+<path d="M18 19V33M11 26H25" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+<circle cx="42" cy="31" r="4.25" fill="#ffb334"/><circle cx="42" cy="29" r="4.25" fill="#ffe047"/><circle cx="50" cy="23" r="4.25" fill="#ff4387"/><circle cx="50" cy="21" r="4.25" fill="#ff7a98"/>
+</g><path fill="#ffbf17" d="M50 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2ZM9 3l1.7 4L15 9l-4.3 1.5L9 15l-1.6-4.5L3 9l4.4-2Z"/>
+</svg>
